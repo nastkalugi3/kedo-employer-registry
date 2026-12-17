@@ -1,0 +1,32 @@
+﻿inn,name,schr_2025,entity_segment,observed_terminal_inn,path_state,existing_group_candidate,control_verified,include_in_group_kpi,decision
+0278030985,"ПУБЛИЧНОЕ АКЦИОНЕРНОЕ ОБЩЕСТВО ""ГАЗПРОМ ГАЗОРАСПРЕДЕЛЕНИЕ УФА""",7506,L,,no_observed_majority_edge,,False,False,unresolved_no_independence_assumption
+1106010917,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""АРКТИК КАТЕРИНГ СЕРВИС""",5174,L,,no_observed_majority_edge,,False,False,unresolved_no_independence_assumption
+2308021656,"АКЦИОНЕРНОЕ ОБЩЕСТВО ""ГАЗПРОМ ГАЗОРАСПРЕДЕЛЕНИЕ КРАСНОДАР""",5718,L,,no_observed_majority_edge,,False,False,unresolved_no_independence_assumption
+2315476661,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""ВЕЛЕССТРОЙ-СМУ""",6324,L,7709787790,candidate_path,,False,False,candidate_cluster
+2623030222,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""СТАВРОПОЛЬСКИЙ БРОЙЛЕР""",8813,L,9704134230,candidate_path,,False,False,candidate_cluster
+2801258213,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""СИНОПЕК ИНЖИНИРИНГ ГРУП РУС""",6351,L,,no_observed_majority_edge,,False,False,unresolved_no_independence_assumption
+4400001172,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""СОВКОМБАНК ТЕХНОЛОГИИ""",6296,L,4401116480,candidate_path,,False,False,candidate_cluster
+4824096971,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""БОЛЬШАЯ МЕДВЕДИЦА""",9318,L,,no_observed_majority_edge,,False,False,unresolved_no_independence_assumption
+5001061220,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""ЭНЕРГОСЕТЬ""",5627,L,7709476057,candidate_path,,False,False,candidate_cluster
+5003150437,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""ВБ ТЕХ""",8031,L,,no_observed_majority_edge,,False,False,unresolved_no_independence_assumption
+6167128827,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""ИМПЭКС-ДОН""",5096,L,,no_observed_majority_edge,,False,False,unresolved_no_independence_assumption
+6330037352,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""НОВА""",5804,L,,no_observed_majority_edge,,False,False,unresolved_no_independence_assumption
+6674357664,"ЗАКРЫТОЕ АКЦИОНЕРНОЕ ОБЩЕСТВО ""ЭНЕРГОСТРОЙ""",5092,L,,no_observed_majority_edge,,False,False,unresolved_no_independence_assumption
+6803629911,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""ТАМБОВСКИЙ БЕКОН""",6373,L,7728278043,candidate_path,,False,False,candidate_cluster
+7451302600,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""АВТОТРАНС""",8406,L,9703127582,candidate_path,,False,False,candidate_cluster
+7453261282,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""КИЛОБАЙТ""",10451,LE,9703127582,candidate_path,,False,False,candidate_cluster
+7605016030,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""КОМПАНИЯ ""ТЕНЗОР""",6112,L,7604117854,candidate_path,,False,False,candidate_cluster
+7701757507,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""РЖД-ТРАНСПОРТНАЯ БЕЗОПАСНОСТЬ""",8321,L,7708503727,candidate_path,U08,False,False,candidate_cluster
+7712101996,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""КРОСТ-Д""",7557,L,,no_observed_majority_edge,,False,False,unresolved_no_independence_assumption
+7715215381,"АКЦИОНЕРНОЕ ОБЩЕСТВО ""ЛОТЕРЕИ МОСКВЫ""",5080,L,,no_observed_majority_edge,,False,False,unresolved_no_independence_assumption
+7717798160,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""РБЕ""",29698,LE,,no_observed_majority_edge,,False,False,unresolved_no_independence_assumption
+7722267655,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""АЙЭФСИЭМ ГРУПП""",6997,L,9718189239,candidate_path,,False,False,candidate_cluster
+7723421691,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""ЛЕВ СТРОЙ""",5254,L,,no_observed_majority_edge,,False,False,unresolved_no_independence_assumption
+7725693725,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""ОУПЕН МСК""",5854,L,,no_observed_majority_edge,,False,False,unresolved_no_independence_assumption
+7743180892,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""ТЦР""",8108,L,2540283195,candidate_path,,False,False,candidate_cluster
+7743912930,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""ГЛАВКАПСТРОЙ""",5068,L,,no_observed_majority_edge,,False,False,unresolved_no_independence_assumption
+8603093264,"АКЦИОНЕРНОЕ ОБЩЕСТВО ""ЕРМАКОВСКОЕ ПРЕДПРИЯТИЕ ПО РЕМОНТУ СКВАЖИН""",6719,L,,no_observed_majority_edge,,False,False,unresolved_no_independence_assumption
+8608063129,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""СПЕЦПРОМСЕРВИС""",5702,L,,no_observed_majority_edge,,False,False,unresolved_no_independence_assumption
+8612003852,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""ЭКОТОН""",5391,L,,no_observed_majority_edge,,False,False,unresolved_no_independence_assumption
+9308011724,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""ТОРГОВЫЙ ДОМ ""ГОРНЯК""",5785,L,,no_observed_majority_edge,,False,False,unresolved_no_independence_assumption
+9704161593,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""ЯНДЕКС КРАУД""",7427,L,3900019850,candidate_path,,False,False,candidate_cluster

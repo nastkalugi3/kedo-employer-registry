@@ -1,0 +1,22 @@
+# Секреты и ключи API не хранятся в репозитории (DADATA_TOKEN задаётся в .env локально)
+.env
+*.key
+
+# Полная выгрузка ФНС (36 МБ) не входит в репозиторий: в data/ лежит нужный отфильтрованный снимок
+data/fns/
+*.zip
+
+# Окружение и кэши
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.pytest_cache/
+.ruff_cache/
+
+# Временные файлы ноутбука расчётов (notebooks/stage1_calculations.ipynb)
+notebooks/dl39/
+notebooks/wei_kedo_release/
+notebooks/sheet_cache/
+dl39/
+wei_kedo_release/
+sheet_cache/

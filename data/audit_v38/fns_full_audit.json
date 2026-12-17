@@ -1,0 +1,14 @@
+{
+  "archive_sha256": "f0f519403f48088b795f54fd8700c2a5a4b52bd5f891b2cdbb160acb4a410406",
+  "counts": {
+    "rows": 1922430,
+    "300": 6738,
+    "1000": 1081,
+    "2000": 281,
+    "LE": 2,
+    "L": 30,
+    "ME": 249
+  },
+  "duplicate_inn": 0,
+  "snapshot_only": true
+}

@@ -1,0 +1,28 @@
+# Проверка при каждом пуше: стиль кода, тесты, воспроизведение конвейера и сборка витрин дашборда.
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+      - name: Install pinned dependencies
+        run: pip install -r requirements.txt
+      - name: Lint and format
+        run: |
+          ruff check .
+          ruff format --check .
+      - name: Tests
+        run: python -m pytest -q
+      - name: Reproduce pipeline (10 stages, 29 outputs by SHA-256)
+        run: python scripts/audit_release_v38.py
+      - name: Build dashboard marts
+        run: python datalens_v39/build_datalens.py . --out /tmp/dl39

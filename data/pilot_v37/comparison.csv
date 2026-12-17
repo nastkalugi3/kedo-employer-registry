@@ -1,0 +1,5 @@
+﻿method,entities,queries,scope_cases,scope_leads,rejected,no_relevant_result,domain_unverified,exact_entity_confirmed,active_minutes_measured,precision_recall
+general,8,8,0,2,4,2,0,0,,not measurable without independent ground truth
+official,8,8,0,0,0,5,3,0,,not measurable without independent ground truth
+vendor_industry,8,8,2,0,2,4,0,0,,not measurable without independent ground truth
+vacancies,8,8,0,0,4,4,0,0,,not measurable without independent ground truth

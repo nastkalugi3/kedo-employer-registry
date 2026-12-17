@@ -1,0 +1,107 @@
+{
+ "n_queries_companies": 36,
+ "n_units": 26,
+ "n_le": 321,
+ "n_le_valid": 314,
+ "le_okved_share": 0.207,
+ "le_region_share": 1.0,
+ "le_schr_share": 0.236,
+ "le_schr_fresh_share": 0.162,
+ "le_rev_fresh_share": 0.436,
+ "heads_schr_hidden": "18 из 26",
+ "name_match_precision": "10/18",
+ "units_hc_found": "24/26",
+ "units_segment_defined": "22/26",
+ "kedo_units_веб-поиск + LLM": 9,
+ "kedo_units_API «Работа России»": 5,
+ "kedo_units_кейсы вендоров": 5,
+ "kedo_units_union": 17,
+ "kedo_web_hit_rate_on_checked": "9/16",
+ "kedo_tv_hit_rate_on_checked": "5/20",
+ "tv_recall_on_large_known_pos": "1/6",
+ "web_false_positive_candidates_rejected": 8,
+ "status_distribution": {
+  "0 — нет данных": 9,
+  "1 — интерес/выбор": 2,
+  "2 — внедрение/частично": 11,
+  "3 — используется масштабно": 4
+ },
+ "segment_distribution": {
+  "L (по нижней границе)": 1,
+  "LE": 16,
+  "ME (по нижней границе)": 2,
+  "вне цели (<2 000)": 3,
+  "не определён": 2,
+  "не определён (дочерняя, группа не собрана; юрлицо 1140)": 1,
+  "не определён (дочерняя, группа не собрана; юрлицо 367)": 1
+ },
+ "hc_public_found_pass1": 9,
+ "hc_pass2_searched": 11,
+ "hc_pass2_found": 9,
+ "target_by_segment": {
+  "LE": 16,
+  "L": 1,
+  "ME": 2
+ },
+ "target_n": 19,
+ "target_kedo23": 12,
+ "holding_trees": {
+  "U02": {
+   "egrul_total": 32,
+   "processed": 32,
+   "active_added": 32,
+   "liquidated": 0
+  },
+  "U03": {
+   "egrul_total": 31,
+   "processed": 31,
+   "active_added": 19,
+   "liquidated": 12
+  },
+  "U04": {
+   "egrul_total": 55,
+   "processed": 55,
+   "active_added": 42,
+   "liquidated": 13
+  },
+  "U05": {
+   "egrul_total": 31,
+   "processed": 31,
+   "active_added": 18,
+   "liquidated": 13
+  },
+  "U06": {
+   "egrul_total": 83,
+   "processed": 83,
+   "active_added": 76,
+   "liquidated": 7
+  },
+  "U07": {
+   "egrul_total": 27,
+   "processed": 27,
+   "active_added": 23,
+   "liquidated": 4
+  },
+  "U08": {
+   "egrul_total": 482,
+   "processed": 25,
+   "active_added": 25,
+   "liquidated": 0
+  },
+  "U09": {
+   "egrul_total": 8,
+   "processed": 8,
+   "active_added": 5,
+   "liquidated": 3
+  },
+  "U10": {
+   "egrul_total": 12,
+   "processed": 12,
+   "active_added": 12,
+   "liquidated": 0
+  }
+ },
+ "magnit_disclosed_sum": 27276,
+ "magnit_hidden_le": 18,
+ "magnit_n_le": 34
+}

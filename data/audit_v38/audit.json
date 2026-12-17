@@ -1,0 +1,57 @@
+{
+  "offline_stages": 10,
+  "verified_outputs": 29,
+  "changed_outputs": [],
+  "checks": {
+    "registry": 590,
+    "active": 469,
+    "review": 121,
+    "priority_schr_sum": 229453,
+    "candidate_cluster_schr_sum": 89255,
+    "existing_rzd_not_added": 8321,
+    "comparison_queries": 32,
+    "group_headcounts_approved": 0,
+    "actual_employee_penetration": null,
+    "budget_hours": [
+      309.5,
+      897.75,
+      3127.33
+    ]
+  },
+  "sha256": {
+    "out/units.csv": "46f7a15365f857e59b90a8c51a97327ca45b8b3d2c1b6926b48c6606d8da6e62",
+    "out/legal_entities.csv": "d4465edacab8a5722d18e8e0b82570ed04546d5f9d6baa82a197ba4d9e93416c",
+    "out/evidence.csv": "34db1e89b7f76c320ff8462f3855bc3d8ee5d09b166fe0de9582bd5944af622f",
+    "out/rejected.csv": "0de6469a5eb85322c4e5db8c36b59e34ab74a3bee2af1500cf619c0c8e6203a0",
+    "out/metrics.json": "e4273a1ed2b2d2fef0f789b898d31066ac132eb883d1cba3f7ad5212bce448c3",
+    "review_v3/units_v3.csv": "ae609e5d5f61ca73928604732860a026b0a2cb60417a3c428431137d6473f151",
+    "review_v3/legal_v3.csv": "cf839039f6ced65a78f6519c46df87d400c1611c3ecd66299ec4a0204c5cb6c2",
+    "review_v3/evidence_v3.csv": "533c1c9d4e7d544e46f5d99f945ca3310a19f57e1aa9fbcecd2f6995717d637f",
+    "review_v3/metrics_v3.json": "9b6beb9a4b1a6ae65ace5160b8d09a87ee102aca81c4fabdda1d63251d62ad1c",
+    "review_v3/budget_v3.csv": "b04de7a9f1fd8b20e9d4272baf099d647e58d26f6bd33e9512cd0850ce2c7fde",
+    "extension_v3/output/fns_review_queue.csv": "fd5c4334d61bba65f067e9e0a8f0705e8d462f916678194b6193a10abb931c5b",
+    "extension_v3/output/queue_metrics.json": "f2c92e05306d89b6ddf1ab10ed5191fe611f62d379c803f67dd42efa2052d288",
+    "enrichment_v32/reconciliation.csv": "09f4f993c6eec3d43aca74fc45acc70afc2a34aa186f35aa1a74c73009c3c0cb",
+    "enrichment_v32/metrics.json": "e8c47b70d79420819a1bce48e770cd55a254e995e632992ffda016a4798554d1",
+    "enrichment_v33/registry_v33.csv": "07421390be342f1f222c5a8dd45edc681dbc5efec4f15765f50fa68f485f8d83",
+    "enrichment_v33/active_candidates_v33.csv": "8b5e47ae6fe904172a564eee495d8ae0d3992622488ea64b24d0dcdd284bb41b",
+    "enrichment_v33/status_review_v33.csv": "48deb3938afb4c4cdaf37d56fc02817b302c737d7e53bb32f13dbb7e0003baf4",
+    "enrichment_v33/metrics.json": "073ed8614a649b2659273e974aa18041e7b12ddb9b74ead6923ec0ecbc63121d",
+    "affiliation_v34/candidate_paths.csv": "86785bac667d78beafba9c79578d469b2168dcacb8869cc4fc6202cbf1343f50",
+    "affiliation_v35/ownership_edges.csv": "c66549dc1ad1c2a5acf170917663c73a68d236c602ed2ab8528f5de99dbbfef2",
+    "affiliation_v35/candidate_paths.csv": "5c0d5389e8fa2c518918377999d428a60c477387a11e655a957d9f97425742ba",
+    "affiliation_v35/priority_observed_clusters.csv": "2f0bb3aa1cb09acebb41502be5130340848f00381c3600a811966a6d4b20efb1",
+    "perimeter_v36/legal_priority.csv": "30aa08c47243293e3ca9f275f3e512b0655fd0715401159f992446c9b9c9cc85",
+    "perimeter_v36/cluster_review.csv": "731f5fc8491bb519db333e2e1335c98723a62a971baa84df0819ca166977636b",
+    "perimeter_v36/metrics.json": "ae717c561f647156a082bf14fb9b65e1ad1145540ac410d4a17109013008c224",
+    "pilot_v37/sample.csv": "8ce7524c039a00729e9cb2b872718fa8217d85a51f7bc42f9ec17f21f1db36fb",
+    "pilot_v37/comparison.csv": "1ee59a2d7ea9ea5253e4f1cd2b0052779aee676f940d66d20c91209eb7d588d2",
+    "pilot_v37/budget_v37.csv": "b43b9bdf8a13ea0429c37fca84b894dfc1658b287d993013f4b5140b8eaaba7a",
+    "pilot_v37/metrics.json": "9b9c430fddeca54d9c4b2e9620a894432b2d19ac0e51923889654485a0596322"
+  },
+  "limitations": [
+    "Checks are not an independent external review",
+    "No live API, raw FNS XML re-download or DataLens check",
+    "No gold labels or measured human time"
+  ]
+}

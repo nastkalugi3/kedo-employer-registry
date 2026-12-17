@@ -1,0 +1,21 @@
+{
+  "legal_entities": 281,
+  "unique_inn": 281,
+  "segments": {
+    "LE": 2,
+    "L": 30,
+    "ME": 249
+  },
+  "existing_pilot": 5,
+  "overlap_inn": [
+    "1615014289",
+    "2311168514",
+    "7701859844",
+    "7704696570",
+    "7826084060"
+  ],
+  "new_candidates": 276,
+  "prior_owner_rows": 40,
+  "confirmed_new_groups": 0,
+  "confirmed_new_kedo_users": 0
+}

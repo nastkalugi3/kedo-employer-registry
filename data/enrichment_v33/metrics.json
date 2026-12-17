@@ -1,0 +1,42 @@
+{
+  "total": 590,
+  "matched": 585,
+  "status": {
+    "ACTIVE": 469,
+    "LIQUIDATED": 105,
+    "UNKNOWN": 5,
+    "BANKRUPT": 6,
+    "REORGANIZING": 5
+  },
+  "status_pilot": {
+    "ACTIVE": 202,
+    "LIQUIDATED": 105,
+    "UNKNOWN": 3,
+    "REORGANIZING": 4
+  },
+  "status_new": {
+    "ACTIVE": 267,
+    "UNKNOWN": 2,
+    "BANKRUPT": 6,
+    "REORGANIZING": 1
+  },
+  "ogrn": 585,
+  "api_okved": 571,
+  "pilot_old_okved": 65,
+  "pilot_combined_okved": 299,
+  "active_api_okved": 469,
+  "new_active_segments": {
+    "ME": 236,
+    "L": 29,
+    "LE": 2
+  },
+  "finance_rows": 0,
+  "owner_edges": 0,
+  "unmatched_inns": [
+    "0274056990",
+    "0275009544",
+    "1322010439",
+    "2310053662",
+    "7825706086"
+  ]
+}

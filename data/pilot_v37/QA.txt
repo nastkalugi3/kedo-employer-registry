@@ -1,0 +1,6 @@
+...................................................................      [100%]
+67 passed in 7.90s
+data/pilot_v37/sample.csv: OK
+data/pilot_v37/comparison.csv: OK
+data/pilot_v37/budget_v37.csv: OK
+data/pilot_v37/metrics.json: OK

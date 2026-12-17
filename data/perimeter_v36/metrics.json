@@ -1,0 +1,22 @@
+{
+  "priority_entities": 31,
+  "priority_schr_sum": 229453,
+  "entities_with_candidate_path": 12,
+  "observed_terminal_nodes": 11,
+  "observed_schr_sum": 89255,
+  "unresolved_entities": 19,
+  "unresolved_schr_sum": 140198,
+  "existing_group_clusters": 1,
+  "existing_group_schr_not_added": 8321,
+  "new_candidate_clusters": 10,
+  "new_candidate_schr_sum": 80934,
+  "approved_group_headcounts": 0,
+  "headcount_observations": 12,
+  "kedo_observations": 17,
+  "kedo_decisions": {
+    "accept_scope": 3,
+    "candidate_only": 4,
+    "corroboration": 3,
+    "reject": 7
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "as_of": "2026-12-13",
+  "groups": 26,
+  "legal_raw": 321,
+  "legal_clean": 314,
+  "inn_checksum_valid": 314,
+  "okved_filled": 65,
+  "schr_filled": 74,
+  "schr_2025_filled": 48,
+  "evidence_total": 29,
+  "evidence_dated": 23,
+  "legal_candidate_evidence_count": 13,
+  "legal_with_candidate_evidence": 13,
+  "review_decisions": 5,
+  "legacy_cohort": {
+    "groups": 19,
+    "headcount_as_reported": 2579182,
+    "status_counts": {
+      "0": 7,
+      "2": 9,
+      "3": 3
+    },
+    "status_2_3_groups": 12,
+    "status_2_3_share": 0.631578947368421,
+    "headcount_in_status_2_3_groups": 1898282,
+    "headcount_in_status_3_groups": 80500,
+    "revenue_available": 11,
+    "segment_v3": {
+      "LE": 16,
+      "не определён": 1,
+      "L–LE": 1,
+      "ME–LE": 1
+    }
+  },
+  "candidate_cohort_v3": {
+    "groups": 18,
+    "headcount_as_reported": 2577160,
+    "status_counts": {
+      "0": 7,
+      "2": 8,
+      "3": 3
+    },
+    "status_2_3_groups": 11,
+    "status_2_3_share": 0.6111111111111112,
+    "headcount_in_status_2_3_groups": 1896260,
+    "headcount_in_status_3_groups": 80500,
+    "revenue_available": 11,
+    "segment_v3": {
+      "LE": 16,
+      "L–LE": 1,
+      "ME–LE": 1
+    }
+  },
+  "actual_employee_penetration": null,
+  "note": "Исторические публикации разновременны; суммарный фактический охват не оценивается."
+}

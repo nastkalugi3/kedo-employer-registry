@@ -1,0 +1,13 @@
+{
+  "unique_entities": 590,
+  "pilot": 314,
+  "new_candidate": 276,
+  "snapshot_matches": 379,
+  "pilot_matches": 103,
+  "pilot_2025_before": 48,
+  "pilot_states": {
+    "same_2025": 48,
+    "not_in_snapshot": 211,
+    "new_2025": 55
+  }
+}

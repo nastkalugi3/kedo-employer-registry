@@ -1,0 +1,24 @@
+[project]
+name = "kedo-employer-registry"
+version = "1.0.0"
+description = "Реестр крупных работодателей РФ и проникновение КЭДО: пилот, конвейер данных и дашборд"
+requires-python = ">=3.11"
+license = "MIT"
+
+[tool.ruff]
+line-length = 120
+src = ["src"]
+# генератор ноутбука хранит код ячеек в строках — проверяется исполнением ноутбука (nbclient), а не линтером
+extend-exclude = ["scripts/make_nb.py", "scripts/make_calc_notebook.py", "notebooks"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "N", "D", "UP", "B"]
+ignore = ["D203", "D213"]
+
+[tool.ruff.lint.per-file-ignores]
+"scripts/*" = ["N806", "N816"]  # константы-таблицы пилота в верхнем регистре внутри цикла сборки
+"tests/*" = ["D"]  # имена тестов говорят сами за себя; docstring для них не требуем
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

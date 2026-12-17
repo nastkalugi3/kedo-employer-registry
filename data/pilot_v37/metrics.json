@@ -1,0 +1,11 @@
+{
+  "sample": 8,
+  "planned_queries": 32,
+  "additional_search_queries": 12,
+  "explicit_page_opens": 4,
+  "brand_scope_cases": 2,
+  "exact_entity_confirmed": 0,
+  "independent_truth_set": false,
+  "measured_human_time": false,
+  "group_kpi_changed": false
+}

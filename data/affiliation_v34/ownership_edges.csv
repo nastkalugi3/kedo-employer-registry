@@ -1,0 +1,11 @@
+id,child_inn,parent_inn,share_pct,relation,evidence_level,source,checked_on
+A01,7825706086,9722079341,100,ownership,secondary,https://firmoteka.ru/7825706086,2026-12-13
+A02,7707648286,9722079341,100,ownership,secondary,https://www.tbank.ru/business/contractor/legal/1077763863913/,2026-12-13
+A03,7840383697,9722079341,100,ownership,secondary,https://firmoteka.ru/7840383697,2026-12-13
+A04,2310053662,2310031475,99,ownership,secondary,https://www.tbank.ru/business/contractor/legal/1022301614873/,2026-12-13
+A05,7701757507,7708182801,100,ownership,secondary,https://firmoteka.ru/7701757507,2026-12-13
+A06,7708182801,7708503727,100,ownership,corporate_site,https://www.rzd-am.ru/,2026-12-13
+A07,9704161593,9704135610,100,ownership,secondary,https://firmoteka.ru/9704161593,2026-12-13
+A08,9704135610,3900019850,100,ownership,secondary,https://check.tochka.com/company/1227700245410/,2026-12-13
+A09,4400001172,4401116480,100,ownership,secondary,https://proverim.org/organizations/4400001172/,2026-12-13
+A10,7716511464,7708503727,,institution_founder,secondary,https://www.tbank.ru/business/contractor/legal/1047796593525/,2026-12-13

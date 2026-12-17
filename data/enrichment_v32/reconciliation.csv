@@ -1,0 +1,591 @@
+﻿inn,name,scope,existing_unit_id,old_schr,old_schr_year,fns_schr_2025,fns_date,reconciliation,fns_income_bln,fns_expense_bln,old_revenue_bln,old_revenue_year,old_okved,old_region,old_source,fns_source,ownership_state,group_kpi_action
+0265028636,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""ОЙЛ-СЕРВИС""",candidate,,,,2110,31.12.2025,candidate_2025,4.425,4.266,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+0266033773,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""РЕМОНТНО-МЕХАНИЧЕСКИЙ ЗАВОД""",candidate,,,,2098,31.12.2025,candidate_2025,27.048,23.808,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+0272010012,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ НАУЧНО-ПРОИЗВОДСТВЕННОЕ ПРЕДПРИЯТИЕ ""БУРИНТЕХ""",candidate,,,,2437,31.12.2025,candidate_2025,12.025,11.295,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+0273064405,ООО КАРГО СТОРИДЖ ТРАНСПОРТЭЙШН,pilot,U02,25,2025,25,31.12.2025,same_2025,0.153,0.133,0.146,2025,,Республика Башкортостан,https://checko.ru/search?query=0273064405,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+0273074442,ООО ИКС 5 ДЛЯ БИЗНЕСА,pilot,U02,30,2025,30,31.12.2025,same_2025,2.592,2.575,2.6,2025,,Республика Башкортостан,https://checko.ru/search?query=0273074442,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+0273910111,ООО ПРОДУКТЫ,pilot,U02,,,,,not_in_snapshot,,,,,,г. Москва,https://checko.ru/search?query=0273910111,,unverified,none
+0274056990,ООО БМ ТЕЛЕКОМ,pilot,U06,,,,,not_in_snapshot,,,,,,Республика Башкортостан,https://checko.ru/search?query=0274056990,,unverified,none
+0274144861,"АКЦИОНЕРНОЕ ОБЩЕСТВО ""БАШКИРАВТОДОР""",candidate,,,,3751,31.12.2025,candidate_2025,10.877,10.84,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+0274394540,"АКЦИОНЕРНОЕ ОБЩЕСТВО ""БАШАВТОТРАНС""",candidate,,,,4946,31.12.2025,candidate_2025,7.798,8.919,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+0275009544,"АКЦИОНЕРНОЕ ОБЩЕСТВО ""БАШНЕФТЕГЕОФИЗИКА""",candidate,,,,2922,31.12.2025,candidate_2025,39.533,34.575,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+0275045380,ЧУЗ КБ РЖД-МЕДИЦИНА Г. УФА,pilot,U08,,,,,not_in_snapshot,,,1.5,2025,,Республика Башкортостан,https://checko.ru/search?query=0275045380,,unverified,none
+0276162626,ООО ЗЕЛЕНАЯ ТОЧКА УФА,pilot,U06,,,,,not_in_snapshot,,,,,,Республика Башкортостан,https://checko.ru/search?query=0276162626,,unverified,none
+0278030985,"ПУБЛИЧНОЕ АКЦИОНЕРНОЕ ОБЩЕСТВО ""ГАЗПРОМ ГАЗОРАСПРЕДЕЛЕНИЕ УФА""",candidate,,,,7506,31.12.2025,candidate_2025,13.199,13.735,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+0278088368,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""СНЭМА-СЕРВИС""",candidate,,,,2906,31.12.2025,candidate_2025,12.727,12.34,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+0278109628,"АКЦИОНЕРНОЕ ОБЩЕСТВО ""УФАНЕТ""",candidate,,,,3064,31.12.2025,candidate_2025,13.752,11.982,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+0541019560,ООО ДАГТЕЛЕКОМ,pilot,U06,,,,,not_in_snapshot,,,,,,Республика Дагестан,https://checko.ru/search?query=0541019560,,unverified,none
+0554008950,"АКЦИОНЕРНОЕ ОБЩЕСТВО ""ЕДИНЫЙ ОПЕРАТОР РЕСПУБЛИКИ ДАГЕСТАН В СФЕРЕ ВОДОСНАБЖЕНИЯ И ВОДООТВЕДЕНИЯ""",candidate,,,,3163,31.12.2025,candidate_2025,9.573,9.835,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+0816001584,ООО ЮГСЕЛЬХОЗ,pilot,U06,,,,,not_in_snapshot,,,,,,Республика Калмыкия,https://checko.ru/search?query=0816001584,,unverified,none
+1003018230,"АКЦИОНЕРНОЕ ОБЩЕСТВО ""КОНДОПОЖСКИЙ ЦЕЛЛЮЛОЗНО-БУМАЖНЫЙ КОМБИНАТ""",candidate,,,,2701,31.12.2025,candidate_2025,23.425,28.817,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+1004013588,ООО ЯКОВЛЕВСКИЙ ГОК,pilot,U04,2211,2021,,,not_in_snapshot,,,18.8,2021,,Белгородская область,https://checko.ru/search?query=1004013588,,unverified,none
+1004014479,ООО СЕВЕРСТАЛЬ СТАЛЬНЫЕ КОНСТРУКЦИИ,pilot,U04,193,2021,,,not_in_snapshot,,,0.34,2021,,Вологодская область,https://checko.ru/search?query=1004014479,,unverified,none
+1101062809,ООО ПЕЧОРУГОЛЬ,pilot,U04,,,,,not_in_snapshot,,,,,,Республика Коми,https://checko.ru/search?query=1101062809,,unverified,none
+1101205461,"АКЦИОНЕРНОЕ ОБЩЕСТВО ""КОМИ ТЕПЛОВАЯ КОМПАНИЯ""",candidate,,,,2422,31.12.2025,candidate_2025,5.99,5.82,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+1106010917,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""АРКТИК КАТЕРИНГ СЕРВИС""",candidate,,,,5174,31.12.2025,candidate_2025,16.109,15.516,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+1207007950,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""ПТИЦЕФАБРИКА АКАШЕВСКАЯ""",candidate,,,,4220,31.12.2025,candidate_2025,40.724,34.689,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+1215135151,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""РЕГИОНСТРОЙ""",candidate,,,,2153,31.12.2025,candidate_2025,16.453,15.49,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+1216016446,ООО ИНТЕРКОМ,pilot,U06,,,,,not_in_snapshot,,,,,,Республика Марий Эл,https://checko.ru/search?query=1216016446,,unverified,none
+1315012925,"АКЦИОНЕРНОЕ ОБЩЕСТВО ""АГРОФИРМА""ОКТЯБРЬСКАЯ""",candidate,,,,2109,31.12.2025,candidate_2025,15.01,11.938,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+1322010439,"АКЦИОНЕРНОЕ ОБЩЕСТВО ""ПТИЦЕФАБРИКА ""ЧАМЗИНСКАЯ""",candidate,,,,2295,31.12.2025,candidate_2025,25.429,19.874,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+1323123107,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""ДЕНТРО""",candidate,,,,2110,31.12.2025,candidate_2025,10.078,10.175,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+1435117944,"АКЦИОНЕРНОЕ ОБЩЕСТВО ""САХАЭНЕРГО""",candidate,,,,2556,31.12.2025,candidate_2025,17.945,23.098,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+1500004950,"АКЦИОНЕРНОЕ ОБЩЕСТВО ""ИНФРАСТРУКТУРНЫЕ ПРОЕКТЫ""",candidate,,,,3449,31.12.2025,candidate_2025,33.282,31.796,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+1615012605,ООО ОТКРЫТАЯ МОБИЛЬНАЯ ПЛАТФОРМА,pilot,U05,360,2025,360,31.12.2025,same_2025,0.479,1.689,0.479,2025,,Республика Татарстан,https://checko.ru/search?query=1615012605,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+1615014289,ООО ИТ ИКС 5 ТЕХНОЛОГИИ,pilot,U02,6395,2025,6395,31.12.2025,same_2025,44.676,41.262,44.7,2025,,Республика Татарстан,https://checko.ru/search?query=1615014289,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+1615014352,"ООО ""МАГНИТ ИТ ЛАБ""",pilot,U01,37,2025,37,31.12.2025,same_2025,0.213,0.186,0.212,2025,62.01,Республика Татарстан,https://checko.ru/search?query=1615014352,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+1644045764,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""УПРАВЛЯЮЩАЯ КОМПАНИЯ  ""ТАТСПЕЦТРАНСПОРТ""",candidate,,,,3993,31.12.2025,candidate_2025,17.513,17.435,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+1644098491,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""ТН-СЕРВИС""",candidate,,,,2883,31.12.2025,candidate_2025,18.189,16.921,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+1645019164,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""ТНГ-ГРУПП""",candidate,,,,2236,31.12.2025,candidate_2025,14.703,14.261,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+1646033958,"ООО ""ДРАЙЛОК ТЕКНОЛОДЖИЗ""",pilot,U24,367,2025,367,31.12.2025,same_2025,5.139,4.626,4.3,2025,17.22,Республика Татарстан,https://checko.ru/search?query=1646033958,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+1648054022,"ООО ""МАГНИТ МАРКЕТ""",pilot,U01,531,2025,531,31.12.2025,same_2025,5.853,12.134,5.1,2025,47.91,Республика Татарстан,https://checko.ru/search?query=1648054022,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+1650333930,"ООО ""НАБЕРЕЖНОЧЕЛНИНСКИЙ ТРУБНЫЙ ЗАВОД""",pilot,U23,950,2025,950,31.12.2025,same_2025,8.605,6.439,8.1,2025,25.62,Республика Татарстан,https://checko.ru/search?query=1650333930,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+1650425411,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""КАМА ПРОФИ""",candidate,,,,2418,31.12.2025,candidate_2025,3.43,3.405,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+1652009537,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""НОВЫЕ ТЕХНОЛОГИИ""",candidate,,,,2464,31.12.2025,candidate_2025,19.239,18.825,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+1655251590,"АКЦИОНЕРНОЕ ОБЩЕСТВО ""БАРС ГРУП""",candidate,,,,2128,31.12.2025,candidate_2025,6.403,6.125,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+1660110241,"АКЦИОНЕРНОЕ ОБЩЕСТВО ""ТАТАВТОДОР""",candidate,,,,2413,31.12.2025,candidate_2025,16.997,16.076,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+1674010127,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""СТРОЙТРЕСТ АЛАБУГА""",candidate,,,,2610,31.12.2025,candidate_2025,23.474,23.131,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+1681000024,"ПУБЛИЧНОЕ АКЦИОНЕРНОЕ ОБЩЕСТВО ""ТАТТЕЛЕКОМ""",candidate,,,,3427,31.12.2025,candidate_2025,11.75,9.549,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+1828017541,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""СТРОИТЕЛЬНО-МОНТАЖНАЯ КОМПАНИЯ ПЛАСТАЛ-СЕРВИС""",candidate,,,,2811,31.12.2025,candidate_2025,0.013,0.034,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+2016005294,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""ГАЗПРОМ ГАЗОРАСПРЕДЕЛЕНИЕ ГРОЗНЫЙ""",candidate,,,,2440,31.12.2025,candidate_2025,3.558,4.151,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+2016081143,"АКЦИОНЕРНОЕ ОБЩЕСТВО ""ЧЕЧЕНЭНЕРГО""",candidate,,,,2318,31.12.2025,candidate_2025,18.879,25.785,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+2126000147,"АКЦИОНЕРНОЕ ОБЩЕСТВО ""АККОНД""",candidate,,,,2728,31.12.2025,candidate_2025,22.75,18.415,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+2130006695,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ""ПРОИЗВОДСТВЕННАЯ КОМПАНИЯ""ПРОМТРАКТОР""",candidate,,,,2439,31.12.2025,candidate_2025,17.159,15.357,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+2221063789,ЧУЗ КБ РЖД-МЕДИЦИНА Г.БАРНАУЛ,pilot,U08,,,,,not_in_snapshot,,,1.8,2025,,Алтайский край,https://checko.ru/search?query=2221063789,,unverified,none
+2222058686,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""НОВЭКС""",candidate,,,,2756,31.12.2025,candidate_2025,13.131,12.752,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+2301075500,ООО ПРОГТЕХ-ЮГ,pilot,U06,,,,,not_in_snapshot,,,,,,Краснодарский край,https://checko.ru/search?query=2301075500,,unverified,none
+2308021656,"АКЦИОНЕРНОЕ ОБЩЕСТВО ""ГАЗПРОМ ГАЗОРАСПРЕДЕЛЕНИЕ КРАСНОДАР""",candidate,,,,5718,31.12.2025,candidate_2025,11.295,9.535,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+2308139496,"АКЦИОНЕРНОЕ ОБЩЕСТВО ""ЭЛЕКТРОСЕТИ КУБАНИ""",candidate,,,,3140,31.12.2025,candidate_2025,17.465,14.029,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+2309085638,"ПАО ""МАГНИТ""",pilot,U01,36,2025,36,31.12.2025,same_2025,59.206,52.043,0.412,2025,68.20.21,Краснодарский край,https://checko.ru/search?query=2309085638,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+2310031475,"АО ""ТАНДЕР""",pilot,U01,,,,,not_in_snapshot,,,3100.0,2025,47.11,Краснодарский край,https://checko.ru/search?query=2310031475,,unverified,none
+2310053662,"ООО ""СЕЛЬТА""",pilot,U01,10204,2023,,,not_in_snapshot,,,79.5,2025,49.41.2,Краснодарский край,https://checko.ru/search?query=2310053662,,unverified,none
+2310057787,"ООО ""ТД-ХОЛДИНГ""",pilot,U01,,,,,not_in_snapshot,,,47.5,2025,10.39.2,Краснодарский край,https://checko.ru/search?query=2310057787,,unverified,none
+2310105783,"ООО ""РИТЕЙЛ ИМПОРТ""",pilot,U01,,,6,31.12.2025,new_2025,0.121,0.206,0.053,2025,46.34,Краснодарский край,https://checko.ru/search?query=2310105783,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+2310123447,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""ТВК-Р""",candidate,,,,2540,31.12.2025,candidate_2025,18.346,17.339,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+2310178862,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""ТИАР-ПРОДЖЕКТ""",candidate,,,,2409,31.12.2025,candidate_2025,4.228,3.884,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+2311077377,ЧУЗ КБ РЖД-МЕДИЦИНА Г. КРАСНОДАР,pilot,U08,,,,,not_in_snapshot,,,2.2,2025,,Краснодарский край,https://checko.ru/search?query=2311077377,,unverified,none
+2311147190,"ООО ""ЛОГИСТИКА АЛЬТЕРНАТИВА""",pilot,U01,,,1,31.12.2025,new_2025,1.788,1.858,1.7,2025,46.34,Краснодарский край,https://checko.ru/search?query=2311147190,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+2311168514,"ООО ""ИТМ""",pilot,U01,4735,2025,4735,31.12.2025,same_2025,21.435,19.563,21.4,2025,62.01,Краснодарский край,https://checko.ru/search?query=2311168514,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+2311209369,"ООО ""УК ""ИНДУСТРИАЛЬНЫЙ ПАРК КРАСНОДАР""",pilot,U01,109,2025,109,31.12.2025,same_2025,1.101,1.055,0.668,2025,35.11.1,Краснодарский край,https://checko.ru/search?query=2311209369,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+2311223910,"ООО ""КОНДИТЕР КУБАНИ""",pilot,U01,323,2025,323,31.12.2025,same_2025,5.736,4.497,5.3,2025,10.82.2,Краснодарский край,https://checko.ru/search?query=2311223910,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+2311223966,"ООО ""КУБАНСКИЙ КОМБИНАТ ХЛЕБОПРОДУКТОВ""",pilot,U01,489,2025,489,31.12.2025,same_2025,5.724,4.605,5.3,2025,10.72.35,Краснодарский край,https://checko.ru/search?query=2311223966,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+2311236884,"ООО ""ВОЛШЕБНАЯ СВЕЖЕСТЬ""",pilot,U01,,,2,31.12.2025,new_2025,0.0,0.068,,,01.25,Краснодарский край,https://checko.ru/search?query=2311236884,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+2311237158,"ООО ""ЗЕЛЕНЬ ЮГА""",pilot,U01,63,2025,63,31.12.2025,same_2025,0.104,0.442,0.103,2025,01.13.9,Краснодарский край,https://checko.ru/search?query=2311237158,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+2311338156,"ООО ""МК ОНЛАЙН""",pilot,U01,,,0,31.12.2025,new_2025,0.074,0.261,,,47.91,Краснодарский край,https://checko.ru/search?query=2311338156,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+2311340290,"ООО ""МАГНИТ АЛЬЯНС""",pilot,U01,,,0,31.12.2025,new_2025,16.959,87.657,,,64.2,Краснодарский край,https://checko.ru/search?query=2311340290,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+2311341134,"АО ""ГРАНД-М""",pilot,U01,,,1,31.12.2025,new_2025,0.0,0.13,,,64.2,Краснодарский край,https://checko.ru/search?query=2311341134,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+2311351020,"ООО ""МАГНИТ АГРО ФЕРМЕР""",pilot,U01,25,2025,25,31.12.2025,same_2025,1.655,1.409,1.6,2025,46.31,Краснодарский край,https://checko.ru/search?query=2311351020,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+2311360962,"ООО ""ВЫПЕЧКА КУБАНИ""",pilot,U01,,,1,31.12.2025,new_2025,0.001,0.002,,,10.72.4,Краснодарский край,https://checko.ru/search?query=2311360962,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+2311382959,"ООО ""СТЕРНИКС""",pilot,U01,,,1,31.12.2025,new_2025,0.0,0.0,,,64.2,Краснодарский край,https://checko.ru/search?query=2311382959,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+2311383007,"ООО ""СЕЙФ РУМ""",pilot,U01,,,1,31.12.2025,new_2025,0.0,0.0,,,64.2,Краснодарский край,https://checko.ru/search?query=2311383007,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+2312311100,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""ДНЕПРОРУДНЕНСКИЙ ЖЕЛЕЗОРУДНЫЙ КОМБИНАТ""",candidate,,,,3199,31.12.2025,candidate_2025,10.57,11.166,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+2315476661,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""ВЕЛЕССТРОЙ-СМУ""",candidate,,,,6324,31.12.2025,candidate_2025,27.799,25.805,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+2320102816,"НЕПУБЛИЧНОЕ АКЦИОНЕРНОЕ ОБЩЕСТВО ""КРАСНАЯ ПОЛЯНА""",candidate,,,,2418,31.12.2025,candidate_2025,17.281,15.249,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+2352039652,"ООО ""ОТЭКО-ПОРТСЕРВИС""",pilot,U21,1617,2023,,,not_in_snapshot,,,30.5,2025,52.24.2,Краснодарский край,https://checko.ru/search?query=2352039652,,unverified,none
+2451000575,ООО СИБЧЕЛЕНДЖ,pilot,U06,,,,,not_in_snapshot,,,,,,Красноярский край,https://checko.ru/search?query=2451000575,,unverified,none
+2451000695,"ОТКРЫТОЕ АКЦИОНЕРНОЕ ОБЩЕСТВО ""КРАСНОЯРСКИЙ ЗАВОД ХОЛОДИЛЬНИКОВ ""БИРЮСА""",candidate,,,,2358,31.12.2025,candidate_2025,16.68,16.663,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+2460063910,ЧУЗ КБ РЖД-МЕДИЦИНА Г.КРАСНОЯРСК,pilot,U08,,,,,not_in_snapshot,,,2.9,2025,,Красноярский край,https://checko.ru/search?query=2460063910,,unverified,none
+2460087269,"АКЦИОНЕРНОЕ ОБЩЕСТВО ""КРАСНОЯРСКАЯ РЕГИОНАЛЬНАЯ ЭНЕРГЕТИЧЕСКАЯ КОМПАНИЯ""",candidate,,,,3100,31.12.2025,candidate_2025,13.571,13.376,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+2462028886,"АКЦИОНЕРНОЕ ОБЩЕСТВО ""СИБИРЬЭНЕРГОРЕМОНТ""",candidate,,,,4645,31.12.2025,candidate_2025,,,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+2463096688,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""РАЗГУЛЯЙ""",candidate,,,,3090,31.12.2025,candidate_2025,29.391,28.997,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+2464231675,ООО СМАРТ,pilot,U02,,,,,not_in_snapshot,,,47.1,2025,,Красноярский край,https://checko.ru/search?query=2464231675,,unverified,none
+2466189073,"АКЦИОНЕРНОЕ ОБЩЕСТВО ""ГУБЕРНСКИЕ АПТЕКИ""",candidate,,,,2638,31.12.2025,candidate_2025,24.563,23.519,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+2466240347,"АКЦИОНЕРНОЕ ОБЩЕСТВО ""ПОЛЮС ЛОГИСТИКА""",candidate,,,,2592,31.12.2025,candidate_2025,22.479,22.186,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+2466244158,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""ПАРТНЕРЫ КРАСНОЯРСК""",candidate,,,,4270,31.12.2025,candidate_2025,13.741,13.139,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+2518000814,"ПУБЛИЧНОЕ АКЦИОНЕРНОЕ ОБЩЕСТВО ""ПРЕОБРАЖЕНСКАЯ БАЗА ТРАЛОВОГО ФЛОТА""",candidate,,,,2246,31.12.2025,candidate_2025,16.526,21.082,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+2536280071,ООО ЗЕЛЕНАЯ ТОЧКА ВЛАДИВОСТОК,pilot,U06,,,,,not_in_snapshot,,,,,,Приморский край,https://checko.ru/search?query=2536280071,,unverified,none
+2538099431,"АКЦИОНЕРНОЕ ОБЩЕСТВО ""ПРИМОРСКОЕ АВТОДОРОЖНОЕ РЕМОНТНОЕ ПРЕДПРИЯТИЕ""",candidate,,,,2718,31.12.2025,candidate_2025,7.803,8.972,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+2540105410,ЧУЗ КБ РЖД-МЕДИЦИНА Г. ВЛАДИВОСТОК,pilot,U08,,,,,not_in_snapshot,,,1.6,2025,,Приморский край,https://checko.ru/search?query=2540105410,,unverified,none
+2540300122,МК ООО АЧЕМАР ХОЛДИНГС ЛИМИТЕД,pilot,U06,,,,,not_in_snapshot,,,,,,Приморский край,https://checko.ru/search?query=2540300122,,unverified,none
+2540300193,МК ООО КЛАРКИА ХОЛДИНГС ЛИМИТЕД,pilot,U06,,,,,not_in_snapshot,,,,,,Приморский край,https://checko.ru/search?query=2540300193,,unverified,none
+2543111589,ООО ПРОДУКТ-ЭКОНОМ,pilot,U03,,,,,not_in_snapshot,,,0.177,2024,,Приморский край,https://checko.ru/search?query=2543111589,,unverified,none
+2623030222,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""СТАВРОПОЛЬСКИЙ БРОЙЛЕР""",candidate,,,,8813,31.12.2025,candidate_2025,64.222,59.504,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+2631804230,ООО ГОРОДСКИЕ СЕТИ СВЯЗИ,pilot,U06,,,,,not_in_snapshot,,,,,,Ставропольский край,https://checko.ru/search?query=2631804230,,unverified,none
+2634067954,"ООО ""МАГНИТ ИНТЕНС""",pilot,U01,,,1,31.12.2025,new_2025,0.004,0.001,,,64.2,Краснодарский край,https://checko.ru/search?query=2634067954,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+2634070361,ООО ПЕРВОЕ ЦИФРОВОЕ ТЕЛЕВИДЕНИЕ,pilot,U06,,,,,not_in_snapshot,,,,,,Ставропольский край,https://checko.ru/search?query=2634070361,,unverified,none
+2634081081,ООО МТРЕНД,pilot,U06,,,,,not_in_snapshot,,,,,,Ставропольский край,https://checko.ru/search?query=2634081081,,unverified,none
+2634801460,ООО МЕЖРЕГИОНАЛЬНЫЙ КОНТАКТ-ЦЕНТР,pilot,U06,,,,,not_in_snapshot,,,,,,Ставропольский край,https://checko.ru/search?query=2634801460,,unverified,none
+2635086460,ООО КВАРТАЛ ПЛЮС,pilot,U06,,,,,not_in_snapshot,,,,,,Ставропольский край,https://checko.ru/search?query=2635086460,,unverified,none
+2635100562,ООО СЕТЬ,pilot,U06,,,4,31.12.2025,new_2025,1.006,0.443,0.719,2025,,Ставропольский край,https://checko.ru/search?query=2635100562,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+2635812753,"АКЦИОНЕРНОЕ ОБЩЕСТВО ""Х5 СИНЕРГИЯ""",candidate,,,,3098,31.12.2025,candidate_2025,5.512,6.338,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+2636053940,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""ЯММИ ГРУП""",candidate,,,,2060,31.12.2025,candidate_2025,8.984,8.389,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+2723205733,"ООО ""ДВ НЕВАДА""",pilot,U01,7909,2024,,,not_in_snapshot,,,121.0,2025,47.11,Хабаровский край,https://checko.ru/search?query=2723205733,,unverified,none
+2724078132,ЧУЗ КБ РЖД-МЕДИЦИНА Г. ХАБАРОВСК,pilot,U08,,,,,not_in_snapshot,,,3.3,2025,,Хабаровский край,https://checko.ru/search?query=2724078132,,unverified,none
+2725031842,"АКЦИОНЕРНОЕ ОБЩЕСТВО ""ХАБАРОВСКАЯ РЕМОНТНО-МОНТАЖНАЯ КОМПАНИЯ""",candidate,,,,2435,31.12.2025,candidate_2025,17.88,17.67,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+2801258213,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""СИНОПЕК ИНЖИНИРИНГ ГРУП РУС""",candidate,,,,6351,31.12.2025,candidate_2025,49.383,35.372,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+2828002272,"АКЦИОНЕРНОЕ ОБЩЕСТВО ""ПРИИСК СОЛОВЬЁВСКИЙ""",candidate,,,,2967,31.12.2025,candidate_2025,38.459,17.297,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+2901126556,ЧУЗ КП РЖД-МЕДИЦИНА Г. АРХАНГЕЛЬСК,pilot,U08,,,,,not_in_snapshot,,,1.0,2025,,Архангельская область,https://checko.ru/search?query=2901126556,,unverified,none
+3015032466,ООО АСТРАХАНЬ-ПЕЙДЖ,pilot,U05,,,,,not_in_snapshot,,,,,,Астраханская область,https://checko.ru/search?query=3015032466,,unverified,none
+3123035400,ООО ЭЛЬФ,pilot,U06,,,,,not_in_snapshot,,,,,,Белгородская область,https://checko.ru/search?query=3123035400,,unverified,none
+3123080570,ООО ЭФКОМ,pilot,U06,,,,,not_in_snapshot,,,,,,Белгородская область,https://checko.ru/search?query=3123080570,,unverified,none
+3123355954,ООО ЗЕЛЕНАЯ ТОЧКА БЕЛГОРОД,pilot,U06,,,,,not_in_snapshot,,,,,,Белгородская область,https://checko.ru/search?query=3123355954,,unverified,none
+3123377997,"ООО ""ГРИНХАУС""",pilot,U01,349,2025,349,31.12.2025,same_2025,3.888,2.72,3.7,2025,01.13.1,Белгородская область,https://checko.ru/search?query=3123377997,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+3124010222,"АКЦИОНЕРНОЕ ОБЩЕСТВО ""ГАЗПРОМ ГАЗОРАСПРЕДЕЛЕНИЕ БЕЛГОРОД""",candidate,,,,2830,31.12.2025,candidate_2025,4.245,4.273,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+3234007455,"АКЦИОНЕРНОЕ ОБЩЕСТВО ""ГАЗПРОМ ГАЗОРАСПРЕДЕЛЕНИЕ БРЯНСК""",candidate,,,,2130,31.12.2025,candidate_2025,2.969,3.143,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+3250519281,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""БРЯНСКИЙ БРОЙЛЕР""",candidate,,,,3143,31.12.2025,candidate_2025,29.379,24.323,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+3300004509,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""СТУДИЯ КИНО""",candidate,,,,2025,31.12.2025,candidate_2025,0.0,0.0,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+3302015376,ООО МОБИЛКОМ,pilot,U05,,,,,not_in_snapshot,,,,,,Владимирская область,https://checko.ru/search?query=3302015376,,unverified,none
+3307001803,"АКЦИОНЕРНОЕ ОБЩЕСТВО ""МУРОМСКИЙ СТРЕЛОЧНЫЙ ЗАВОД""",candidate,,,,2183,31.12.2025,candidate_2025,11.436,10.936,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+3308006635,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""ВЛАДИМИРСКИЙ СТАНДАРТ""",candidate,,,,3719,31.12.2025,candidate_2025,16.431,17.815,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+3310003494,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""ВЛАДИМИРТЕПЛОГАЗ""",candidate,,,,2290,31.12.2025,candidate_2025,8.793,8.786,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+3328101380,"АКЦИОНЕРНОЕ ОБЩЕСТВО ""ГАЗПРОМ ГАЗОРАСПРЕДЕЛЕНИЕ ВЛАДИМИР""",candidate,,,,2166,31.12.2025,candidate_2025,4.808,4.114,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+3328426765,"АКЦИОНЕРНОЕ ОБЩЕСТВО ""МЯСНАЯ ГАЛЕРЕЯ""",candidate,,,,2483,31.12.2025,candidate_2025,30.005,27.438,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+3328426780,"АКЦИОНЕРНОЕ ОБЩЕСТВО ""СТАРОДВОРСКИЕ КОЛБАСЫ""",candidate,,,,3574,31.12.2025,candidate_2025,52.019,49.837,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+3328434156,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""ТРЕЙД-СЕРВИС""",candidate,,,,2488,31.12.2025,candidate_2025,93.496,92.962,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+3435135658,ООО ПО НВТЗ,pilot,U04,943,2025,943,31.12.2025,same_2025,20.226,20.09,20.1,2025,,Волгоградская область,https://checko.ru/search?query=3435135658,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+3442050010,ООО ТАМЕРЛАН,pilot,U02,,,,,not_in_snapshot,,,1.1,2025,,Волгоградская область,https://checko.ru/search?query=3442050010,,unverified,none
+3444177534,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""ЭКОЦЕНТР""",candidate,,,,3550,31.12.2025,candidate_2025,18.794,18.665,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+3444259579,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""КОНЦЕССИИ ТЕПЛОСНАБЖЕНИЯ""",candidate,,,,2147,31.12.2025,candidate_2025,11.431,11.806,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+3455052505,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""ГАЗПРОМ ГАЗОРАСПРЕДЕЛЕНИЕ ВОЛГОГРАД""",candidate,,,,4004,31.12.2025,candidate_2025,6.751,6.133,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+3523011965,ООО АВИАПРЕДПРИЯТИЕ СЕВЕРСТАЛЬ,pilot,U04,350,2021,,,not_in_snapshot,,,3.4,2021,,Вологодская область,https://checko.ru/search?query=3523011965,,unverified,none
+3524012143,АО СЕВЕРСТАЛЬ СТАЛЬНЫЕ РЕШЕНИЯ,pilot,U04,307,2021,,,not_in_snapshot,,,1.8,2021,,Орловская область,https://checko.ru/search?query=3524012143,,unverified,none
+3524014020,ООО СЕВЕРСТАЛЬ ЦИФРОВЫЕ РЕШЕНИЯ,pilot,U04,,,,,not_in_snapshot,,,0.167,2022,,г. Москва,https://checko.ru/search?query=3524014020,,unverified,none
+3528000597,"ПАО ""СЕВЕРСТАЛЬ""",pilot,U04,,,,,not_in_snapshot,,,770.3,2021,24.10.3,Вологодская область,https://checko.ru/search?query=3528000597,,unverified,none
+3528033345,ООО ГАЗЕТА КУРЬЕР,pilot,U04,,,,,not_in_snapshot,,,,,,Вологодская область,https://checko.ru/search?query=3528033345,,unverified,none
+3528056230,ООО ПРОМЖИЛСТРОЙ,pilot,U04,,,,,not_in_snapshot,,,,,,Вологодская область,https://checko.ru/search?query=3528056230,,unverified,none
+3528072175,ООО ЭНЕРГОРЕМОНТ,pilot,U04,,,,,not_in_snapshot,,,,,,Вологодская область,https://checko.ru/search?query=3528072175,,unverified,none
+3528079646,ООО ССМ-ТЯЖМАШ,pilot,U04,,,,,not_in_snapshot,,,,,,Вологодская область,https://checko.ru/search?query=3528079646,,unverified,none
+3528080440,ООО КОВНИИ,pilot,U04,,,,,not_in_snapshot,,,,,,Вологодская область,https://checko.ru/search?query=3528080440,,unverified,none
+3528080730,НУ МЕДИЦИНСКИЙ ЦЕНТР РОДНИК,pilot,U04,,,,,not_in_snapshot,,,0.214,2025,,Вологодская область,https://checko.ru/search?query=3528080730,,unverified,none
+3528081067,ООО ЭЛЕКТРОРЕМОНТ,pilot,U04,,,,,not_in_snapshot,,,,,,Вологодская область,https://checko.ru/search?query=3528081067,,unverified,none
+3528082543,ООО СЕВЕРСТАЛЬ-ПРОЕКТ,pilot,U04,,,,,not_in_snapshot,,,,,,Вологодская область,https://checko.ru/search?query=3528082543,,unverified,none
+3528085664,ООО ТЕРРА,pilot,U04,,,,,not_in_snapshot,,,,,,Вологодская область,https://checko.ru/search?query=3528085664,,unverified,none
+3528087774,ООО  СПЕЦМОНТАЖ,pilot,U04,,,,,not_in_snapshot,,,,,,Вологодская область,https://checko.ru/search?query=3528087774,,unverified,none
+3528088312,ООО СЕВЕРО-ЗАПАД ОГНЕУПОР,pilot,U04,,,,,not_in_snapshot,,,,,,Вологодская область,https://checko.ru/search?query=3528088312,,unverified,none
+3528088464,ООО ХОЛДИНГОВАЯ ГОРНАЯ КОМПАНИЯ,pilot,U04,,,,,not_in_snapshot,,,,,,Вологодская область,https://checko.ru/search?query=3528088464,,unverified,none
+3528088792,ООО СЕВЕРШТАМП,pilot,U04,,,,,not_in_snapshot,,,,,,Вологодская область,https://checko.ru/search?query=3528088792,,unverified,none
+3528159901,ООО РИК,pilot,U04,,,,,not_in_snapshot,,,,,,Вологодская область,https://checko.ru/search?query=3528159901,,unverified,none
+3528165743,ООО СЕВЕРСТАЛЬ-ВТОРЧЕРМЕТ,pilot,U04,1172,2021,,,not_in_snapshot,,,9.3,2021,,Вологодская область,https://checko.ru/search?query=3528165743,,unverified,none
+3528171465,ООО СЕВЕРСТАЛЬ-ПРОЕКТ,pilot,U04,373,2021,,,not_in_snapshot,,,1.4,2022,,Вологодская область,https://checko.ru/search?query=3528171465,,unverified,none
+3528215377,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""МЕХАНИК""",candidate,,,,2983,31.12.2025,candidate_2025,11.777,11.577,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+3528334840,ООО ЛАБОРАТОРИЯ ИЗМЕРИТЕЛЬНЫХ СИСТЕМ,pilot,U04,,,,,not_in_snapshot,,,,,,Вологодская область,https://checko.ru/search?query=3528334840,,unverified,none
+3662090146,ЧУЗ КБ РЖД-МЕДИЦИНА Г.ВОРОНЕЖ,pilot,U08,,,,,not_in_snapshot,,,1.9,2025,,Воронежская область,https://checko.ru/search?query=3662090146,,unverified,none
+3664000885,"ОТКРЫТОЕ АКЦИОНЕРНОЕ ОБЩЕСТВО ""ГАЗПРОМ ГАЗОРАСПРЕДЕЛЕНИЕ ВОРОНЕЖ""",candidate,,,,3411,31.12.2025,candidate_2025,7.175,5.712,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+3666170000,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""ЦЕНТРАЛЬНО-ЧЕРНОЗЕМНАЯ АГРОПРОМЫШЛЕННАЯ КОМПАНИЯ""",candidate,,,,2137,31.12.2025,candidate_2025,20.014,18.156,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+3728030711,ООО ИНТЕР-НЕТ,pilot,U06,,,,,not_in_snapshot,,,,,,Ивановская область,https://checko.ru/search?query=3728030711,,unverified,none
+3801042576,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ""ФАРМГАРАНТ""",candidate,,,,2402,31.12.2025,candidate_2025,17.5,16.958,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+3808271889,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""БАЙКАЛЬСКАЯ ЭНЕРГЕТИЧЕСКАЯ КОМПАНИЯ-РЕМОНТ""",candidate,,,,2317,31.12.2025,candidate_2025,9.997,9.539,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+3811125221,ООО МАЯК,pilot,U02,,,,,not_in_snapshot,,,58.6,2025,,Иркутская область,https://checko.ru/search?query=3811125221,,unverified,none
+3812079585,ЧУЗ КБ РЖД-МЕДИЦИНА Г. ИРКУТСК,pilot,U08,,,,,not_in_snapshot,,,2.7,2025,,Иркутская область,https://checko.ru/search?query=3812079585,,unverified,none
+3816006073,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""ЕДИНАЯ СЕРВИСНАЯ КОМПАНИЯ СУЭК""",candidate,,,,2897,31.12.2025,candidate_2025,,,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+3840001848,"СЕЛЬСКОХОЗЯЙСТВЕННОЕ АКЦИОНЕРНОЕ ОБЩЕСТВО ""БЕЛОРЕЧЕНСКОЕ""",candidate,,,,3075,31.12.2025,candidate_2025,13.956,11.97,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+3905069220,ООО ВИКТОРИЯ БАЛТИЯ,pilot,U02,,,,,not_in_snapshot,,,16.7,2025,,Калининградская область,https://checko.ru/search?query=3905069220,,unverified,none
+4003037662,"АКЦИОНЕРНОЕ ОБЩЕСТВО ""ИТЕРА""",candidate,,,,2898,31.12.2025,candidate_2025,36.516,32.906,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+4205059919,ООО ИК КУЗБАССУГОЛЬ,pilot,U04,,,,,not_in_snapshot,,,,,,Кемеровская область - Кузбасс,https://checko.ru/search?query=4205059919,,unverified,none
+4205109750,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""КУЗБАССКАЯ ЭНЕРГОСЕТЕВАЯ КОМПАНИЯ""",candidate,,,,3110,31.12.2025,candidate_2025,10.579,7.773,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+4214021372,"АКЦИОНЕРНОЕ ОБЩЕСТВО ""УГОЛЬНАЯ КОМПАНИЯ СИБИРСКАЯ""",candidate,,,,2443,31.12.2025,candidate_2025,18.126,16.191,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+4216002008,"АО ""НЛВЗ""",pilot,U25,100,2025,100,31.12.2025,same_2025,0.389,0.4,0.378,2025,11.01.1,Кемеровская область - Кузбасс,https://checko.ru/search?query=4216002008,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+4217116128,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ХОЛДИНГОВАЯ КОМПАНИЯ ""НОВОЛЕКС""",candidate,,,,3109,31.12.2025,candidate_2025,19.367,19.009,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+4250005979,"АКЦИОНЕРНОЕ ОБЩЕСТВО ""УГОЛЬНАЯ КОМПАНИЯ ""СЕВЕРНЫЙ КУЗБАСС""",candidate,,,,2002,31.12.2025,candidate_2025,3.616,9.062,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+4253002630,ООО РЕГИОН-Н,pilot,U03,,,,,not_in_snapshot,,,,,,г. Санкт-Петербург,https://checko.ru/search?query=4253002630,,unverified,none
+4400001172,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""СОВКОМБАНК ТЕХНОЛОГИИ""",candidate,,,,6296,31.12.2025,candidate_2025,19.799,19.788,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+4400005628,"АКЦИОНЕРНОЕ ОБЩЕСТВО ""ЮВЕЛИТ""",candidate,,,,2842,31.12.2025,candidate_2025,61.299,58.51,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+4501001235,"ЗАКРЫТОЕ АКЦИОНЕРНОЕ ОБЩЕСТВО ""КУРГАНСТАЛЬМОСТ""",candidate,,,,2095,31.12.2025,candidate_2025,24.043,22.893,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+4501007090,ООО БИЗНЕС-КЛУБ,pilot,U05,,,2,31.12.2025,new_2025,0.002,0.002,,,,Курганская область,https://checko.ru/search?query=4501007090,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+4634001636,ООО ФИРМА ТВК И К,pilot,U06,,,,,not_in_snapshot,,,,,,Курская область,https://checko.ru/search?query=4634001636,,unverified,none
+4634004179,ООО ПИЛОТ,pilot,U06,,,,,not_in_snapshot,,,,,,Курская область,https://checko.ru/search?query=4634004179,,unverified,none
+4700000109,"АКЦИОНЕРНОЕ ОБЩЕСТВО ""ГАЗПРОМ ГАЗОРАСПРЕДЕЛЕНИЕ ЛЕНИНГРАДСКАЯ ОБЛАСТЬ""",candidate,,,,2199,31.12.2025,candidate_2025,7.344,5.597,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+4703148343,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""СТРОЙТОРГОВЛЯ""",candidate,,,,2265,31.12.2025,candidate_2025,14.57,14.218,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+4707015827,ООО БОНУС,pilot,U03,,,,,not_in_snapshot,,,,,,г. Санкт-Петербург,https://checko.ru/search?query=4707015827,,unverified,none
+4707037443,ООО СПРИНГФИЛД,pilot,U03,,,,,not_in_snapshot,,,,,,г. Санкт-Петербург,https://checko.ru/search?query=4707037443,,unverified,none
+4714000211,"ПУБЛИЧНОЕ АКЦИОНЕРНОЕ ОБЩЕСТВО ""СЕВЕРНОЕ УПРАВЛЕНИЕ СТРОИТЕЛЬСТВА""",candidate,,,,3254,31.12.2025,candidate_2025,20.862,25.042,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+4714019460,ООО КАНАЛ СТВ,pilot,U06,,,10,31.12.2025,new_2025,0.022,0.021,0.011,2025,,Ленинградская область,https://checko.ru/search?query=4714019460,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+4716015196,ООО ТОСНЕНСКАЯ СТРОИТЕЛЬНАЯ КОМПАНИЯ,pilot,U03,,,,,not_in_snapshot,,,,,,г. Санкт-Петербург,https://checko.ru/search?query=4716015196,,unverified,none
+4824003938,"АКЦИОНЕРНОЕ ОБЩЕСТВО ""ГАЗПРОМ ГАЗОРАСПРЕДЕЛЕНИЕ ЛИПЕЦК""",candidate,,,,2273,31.12.2025,candidate_2025,5.126,4.087,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+4824081559,ООО ЗЕЛЕНАЯ ТОЧКА ЛИПЕЦК,pilot,U06,,,,,not_in_snapshot,,,,,,Липецкая область,https://checko.ru/search?query=4824081559,,unverified,none
+4824096971,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""БОЛЬШАЯ МЕДВЕДИЦА""",candidate,,,,9318,31.12.2025,candidate_2025,0.026,0.026,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+4826004888,"АКЦИОНЕРНОЕ ОБЩЕСТВО ПРОДОВОЛЬСТВЕННАЯ КОМПАНИЯ ""ЛИМАК""",candidate,,,,2288,31.12.2025,candidate_2025,9.103,8.773,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+4826022365,"АКЦИОНЕРНОЕ ОБЩЕСТВО ""ПРОГРЕСС""",candidate,,,,2265,31.12.2025,candidate_2025,53.985,40.152,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+4909095279,"АКЦИОНЕРНОЕ ОБЩЕСТВО ""УСТЬ-СРЕДНЕКАНГЭССТРОЙ""",candidate,,,,3137,31.12.2025,candidate_2025,51.92,50.362,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+5001038736,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""БАЙКАЛ-СЕРВИС ТРАНСПОРТНАЯ КОМПАНИЯ""",candidate,,,,3225,31.12.2025,candidate_2025,16.696,16.631,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+5001061220,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""ЭНЕРГОСЕТЬ""",candidate,,,,5627,31.12.2025,candidate_2025,149.905,148.599,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+5001104280,ООО ГИДРОЭНЕРГОСТРОЙ ТПМ,pilot,U04,,,,,not_in_snapshot,,,,,,Московская область,https://checko.ru/search?query=5001104280,,unverified,none
+5001111094,ООО МКС-БАЛАШИХА,pilot,U06,,,,,not_in_snapshot,,,,,,Московская область,https://checko.ru/search?query=5001111094,,unverified,none
+5003049684,ООО СТАТУС ЛЭНД,pilot,U07,,,,,not_in_snapshot,,,,,,г. Москва,https://checko.ru/search?query=5003049684,,unverified,none
+5003150437,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""ВБ ТЕХ""",candidate,,,,8031,31.12.2025,candidate_2025,42.789,42.453,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+5007064210,ООО ПИК-ПОДМОСКОВЬЕ,pilot,U07,,,,,not_in_snapshot,,,,,,Московская область,https://checko.ru/search?query=5007064210,,unverified,none
+5007101649,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""ГАЗПРОМ ТЕПЛОЭНЕРГО МОСКОВСКАЯ ОБЛАСТЬ""",candidate,,,,3586,31.12.2025,candidate_2025,26.516,25.887,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+5018180392,ООО 160 ДСК СТРОЙКОНСТРУКЦИЯ-2,pilot,U07,,,,,not_in_snapshot,,,,,,Московская область,https://checko.ru/search?query=5018180392,,unverified,none
+5019026876,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""ТАЙМЫР ИНВЕСТ""",candidate,,,,2906,31.12.2025,candidate_2025,66.584,61.156,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+5025018591,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""ШЕРЕМЕТЬЕВО ХЭНДЛИНГ""",candidate,,,,4753,31.12.2025,candidate_2025,16.54,16.462,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+5026015233,ООО АВАНТАЖ,pilot,U06,,,,,not_in_snapshot,,,,,,Московская область,https://checko.ru/search?query=5026015233,,unverified,none
+5027222000,ООО СПЕЦИАЛИЗИРОВАННЫЙ ЗАСТРОЙЩИК РИВЬЕРА ПАРК,pilot,U07,,,0,31.12.2025,new_2025,1.112,0.695,0.162,2025,,Московская область,https://checko.ru/search?query=5027222000,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+5027312461,ООО БАШЕННАЯ ИНФРАСТРУКТУРНАЯ КОМПАНИЯ,pilot,U06,,,,,not_in_snapshot,,,15.9,2025,,Московская область,https://checko.ru/search?query=5027312461,,unverified,none
+5029069967,"ООО ""ЛЕ МОНЛИД""",pilot,U16,,,,,not_in_snapshot,,,456.6,2021,47.59,Московская область,https://checko.ru/search?query=5029069967,,unverified,none
+5029188770,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""ПОЛАТИ""",candidate,,,,3288,31.12.2025,candidate_2025,14.987,13.403,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+5029231232,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""МЕТРОВАГОНМАШ-СЕРВИС""",candidate,,,,2199,31.12.2025,candidate_2025,13.434,11.767,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+5031042176,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""МАРТИН""",candidate,,,,2289,31.12.2025,candidate_2025,26.73,26.204,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+5031047897,"ООО ""КУБАНСКИЙ КУЛИНАР""",pilot,U01,,,7,31.12.2025,new_2025,0.001,0.012,,,10.85,Краснодарский край,https://checko.ru/search?query=5031047897,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+5032070546,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""ЭКОНИВААГРО""",candidate,,,,4265,31.12.2025,candidate_2025,37.922,28.984,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+5032199740,"АКЦИОНЕРНОЕ ОБЩЕСТВО ""ОДИНЦОВСКАЯ ТЕПЛОСЕТЬ""",candidate,,,,2289,31.12.2025,candidate_2025,10.485,11.104,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+5037008735,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""МОСКОВСКИЙ ОБЛАСТНОЙ ЕДИНЫЙ ИНФОРМАЦИОННО- РАСЧЕТНЫЙ ЦЕНТР""",candidate,,,,2129,31.12.2025,candidate_2025,10.656,8.206,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+5038136144,ООО ДМИТРОВСКИЙ МЕТАЛЛОЦЕНТР,pilot,U04,1309,2025,1309,31.12.2025,same_2025,6.602,6.741,6.5,2025,,Московская область,https://checko.ru/search?query=5038136144,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+5047066172,ООО АЭРОЭКСПРЕСС,pilot,U08,824,2025,824,31.12.2025,same_2025,7.898,8.512,6.1,2025,,г. Москва,https://checko.ru/search?query=5047066172,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+5047069984,ООО СЕВЕРСТАЛЬ-ВТОРМЕТ,pilot,U04,,,,,not_in_snapshot,,,,,,Вологодская область,https://checko.ru/search?query=5047069984,,unverified,none
+5047134150,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""ТОП-СЕРВИС""",candidate,,,,2659,31.12.2025,candidate_2025,9.652,7.145,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+5074067030,"АКЦИОНЕРНОЕ ОБЩЕСТВО ""ПОДМОСКОВИЯ""",candidate,,,,4261,31.12.2025,candidate_2025,47.021,46.365,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+5074070562,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""ЛЕГИОН""",candidate,,,,2448,31.12.2025,candidate_2025,4.142,4.102,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+5108300030,АО ОЛКОН,pilot,U04,,,,,not_in_snapshot,,,41.9,2021,,Мурманская область,https://checko.ru/search?query=5108300030,,unverified,none
+5108901271,ООО ОЛКОН-ИНВЕСТ,pilot,U04,,,,,not_in_snapshot,,,,,,Мурманская область,https://checko.ru/search?query=5108901271,,unverified,none
+5246002261,"АО ""БСЗ""",pilot,U26,1140,2021,,,not_in_snapshot,,,10.3,2021,23.12.1,Нижегородская область,https://checko.ru/search?query=5246002261,,unverified,none
+5257041777,ООО СЛАДКАЯ ЖИЗНЬ Н.Н.,pilot,U02,,,,,not_in_snapshot,,,146.4,2025,,Нижегородская область,https://checko.ru/search?query=5257041777,,unverified,none
+5258051464,ЧУЗ КБ РЖД-МЕДИЦИНА Г. НИЖНИЙ НОВГОРОД,pilot,U08,,,,,not_in_snapshot,,,1.8,2025,,Нижегородская область,https://checko.ru/search?query=5258051464,,unverified,none
+5260161312,"ООО ""ТАНДЕМ""",pilot,U01,,,5,31.12.2025,new_2025,0.125,0.042,0.112,2025,68.20.21,Краснодарский край,https://checko.ru/search?query=5260161312,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+5262390050,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""ГАЗПРОМ ГАЗОРАСПРЕДЕЛЕНИЕ НИЖНИЙ НОВГОРОД""",candidate,,,,4273,31.12.2025,candidate_2025,10.278,8.596,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+5301003692,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""ТЕПЛОВАЯ КОМПАНИЯ НОВГОРОДСКАЯ""",candidate,,,,2654,31.12.2025,candidate_2025,8.178,8.344,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+5405162714,"АКЦИОНЕРНОЕ ОБЩЕСТВО ПО СТРОИТЕЛЬСТВУ, РЕМОНТУ И СОДЕРЖАНИЮ АВТОМОБИЛЬНЫХ ДОРОГ И ИНЖЕНЕРНЫХ СООРУЖЕНИЙ ""НОВОСИБИРСКАВТОДОР""",candidate,,,,2442,31.12.2025,candidate_2025,21.034,20.441,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+5405200166,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""СИБИРСКАЯ ПРОДОВОЛЬСТВЕННАЯ КОМПАНИЯ""",candidate,,,,2006,31.12.2025,candidate_2025,13.675,14.014,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+5407268635,ЧУЗ КБ РЖД-МЕДИЦИНА Г. НОВОСИБИРСК,pilot,U08,,,,,not_in_snapshot,,,3.3,2025,,Новосибирская область,https://checko.ru/search?query=5407268635,,unverified,none
+5408022426,ООО ИННОВОТЕХ,pilot,U04,,,7,31.12.2025,new_2025,0.025,0.007,0.022,2025,,Новосибирская область,https://checko.ru/search?query=5408022426,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+5409231687,"АКЦИОНЕРНОЕ ОБЩЕСТВО ""НОВОСИБИРСКИЙ СТРЕЛОЧНЫЙ ЗАВОД""",candidate,,,,2187,31.12.2025,candidate_2025,12.981,11.708,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+5504086398,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""ТД ""ШКУРЕНКО""",candidate,,,,2111,31.12.2025,candidate_2025,23.809,23.714,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+5506070273,ООО ПАНТЕОН,pilot,U03,,,,,not_in_snapshot,,,,,,г. Санкт-Петербург,https://checko.ru/search?query=5506070273,,unverified,none
+5610010369,"АКЦИОНЕРНОЕ ОБЩЕСТВО ""ГАЗПРОМ ГАЗОРАСПРЕДЕЛЕНИЕ ОРЕНБУРГ""",candidate,,,,3504,31.12.2025,candidate_2025,5.99,5.427,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+5610255506,"АКЦИОНЕРНОЕ ОБЩЕСТВО ""ОРЕНБУРГРЕМДОРСТРОЙ""",candidate,,,,2262,31.12.2025,candidate_2025,16.324,16.048,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+5612065701,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""ОРЕНБУРГ-РЕАЛСТРОЙ""",candidate,,,,2192,31.12.2025,candidate_2025,30.64,25.737,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+5617021458,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""СТРОЙЛАНДИЯ.РУ""",candidate,,,,2297,31.12.2025,candidate_2025,14.944,14.414,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+5720015610,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""ЗНАМЕНСКИЙ СЕЛЕКЦИОННО - ГИБРИДНЫЙ ЦЕНТР""",candidate,,,,2293,31.12.2025,candidate_2025,16.032,12.751,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+5809022198,"АКЦИОНЕРНОЕ ОБЩЕСТВО ""ВАСИЛЬЕВСКАЯ ПТИЦЕФАБРИКА""",candidate,,,,2343,31.12.2025,candidate_2025,20.991,18.348,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+5902183841,"АКЦИОНЕРНОЕ ОБЩЕСТВО ""ГАЗПРОМ ГАЗОРАСПРЕДЕЛЕНИЕ ПЕРМЬ""",candidate,,,,2953,31.12.2025,candidate_2025,6.73,5.973,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+5904002096,"АКЦИОНЕРНОЕ ОБЩЕСТВО ""НОВОМЕТ-ПЕРМЬ""",candidate,,,,3054,31.12.2025,candidate_2025,20.332,23.827,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+5904272769,ООО СЕМЬЯ РИТЕЙЛ,pilot,U03,,,,,not_in_snapshot,,,,,,Пермский край,https://checko.ru/search?query=5904272769,,unverified,none
+5914024719,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""НСХ  АЗИЯ ДРИЛЛИНГ""",candidate,,,,2377,31.12.2025,candidate_2025,29.939,26.645,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+6125033299,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""ИНДЮШКИН ДВОР""",candidate,,,,2361,31.12.2025,candidate_2025,15.06,18.058,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+6148003452,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""РОСТОВСКАЯ ЗЕРНОВАЯ КОМПАНИЯ ""РЕСУРС""",candidate,,,,2299,31.12.2025,candidate_2025,10.885,16.959,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+6154150670,ООО СЕВЕРСТАЛЬ СТАЛЬНЫЕ БАШНИ,pilot,U04,59,2022,,,not_in_snapshot,,,0.041,2023,,Ростовская область,https://checko.ru/search?query=6154150670,,unverified,none
+6163026503,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""ПРОИЗВОДСТВЕННО-КОММЕРЧЕСКАЯ ФИРМА ""АТЛАНТИС-ПАК""",candidate,,,,2381,31.12.2025,candidate_2025,18.636,14.168,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+6163090410,ООО РОСТОВСКОЕ МОРЕ,pilot,U07,,,,,not_in_snapshot,,,,,,г. Москва,https://checko.ru/search?query=6163090410,,unverified,none
+6164224554,ЧУЗ КБ РЖД-МЕДИЦИНА Г. РОСТОВ-НА-ДОНУ,pilot,U08,,,,,not_in_snapshot,,,4.0,2025,,Ростовская область,https://checko.ru/search?query=6164224554,,unverified,none
+6166094050,"АКЦИОНЕРНОЕ ОБЩЕСТВО ""КЛЕВЕР""",candidate,,,,2417,31.12.2025,candidate_2025,10.735,10.028,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+6167081833,"АКЦИОНЕРНОЕ ОБЩЕСТВО ""ВОДОКАНАЛ РОСТОВА-НА-ДОНУ""",candidate,,,,2088,31.12.2025,candidate_2025,11.176,9.328,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+6167128827,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""ИМПЭКС-ДОН""",candidate,,,,5096,31.12.2025,candidate_2025,9.137,9.46,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+6205008227,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ГРУППА КОМПАНИЙ ""АЛЬЯНС""",candidate,,,,2577,31.12.2025,candidate_2025,17.994,16.922,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+6230051360,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""ЗАВОД ТЕХНО""",candidate,,,,2483,31.12.2025,candidate_2025,40.981,35.871,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+6311071446,ЧУЗ КБ РЖД-МЕДИЦИНА Г. САМАРА,pilot,U08,,,,,not_in_snapshot,,,2.4,2025,,Самарская область,https://checko.ru/search?query=6311071446,,unverified,none
+6314012801,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""СРЕДНЕВОЛЖСКАЯ ГАЗОВАЯ КОМПАНИЯ""",candidate,,,,4474,31.12.2025,candidate_2025,8.94,8.446,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+6316202773,ООО ОБЛАЧНЫЙ РИТЕИЛ,pilot,U06,,,,,not_in_snapshot,,,,,,Ульяновская область,https://checko.ru/search?query=6316202773,,unverified,none
+6324056090,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""ДСК ДОРТРАНС""",candidate,,,,2485,31.12.2025,candidate_2025,11.81,11.527,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+6330037352,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""НОВА""",candidate,,,,5804,31.12.2025,candidate_2025,37.648,37.123,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+6432005462,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""ФРАКДЖЕТ-ВОЛГА""",candidate,,,,3693,31.12.2025,candidate_2025,29.164,26.772,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+6432009756,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""КОРОЛЬ ДИВАНОВ""",candidate,,,,2015,31.12.2025,candidate_2025,6.958,6.826,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+6432013128,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ КОМБИНАТ ""ДУБКИ""",candidate,,,,3070,31.12.2025,candidate_2025,15.778,15.681,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+6454002828,"ПУБЛИЧНОЕ АКЦИОНЕРНОЕ ОБЩЕСТВО ""ГАЗПРОМ ГАЗОРАСПРЕДЕЛЕНИЕ САРАТОВСКАЯ ОБЛАСТЬ""",candidate,,,,2919,31.12.2025,candidate_2025,3.502,3.901,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+6605001321,БОГДАНОВИЧСКОЕ ОТКРЫТОЕ АКЦИОНЕРНОЕ ОБЩЕСТВО ПО ПРОИЗВОДСТВУ ОГНЕУПОРНЫХ МАТЕРИАЛОВ,candidate,,,,2166,31.12.2025,candidate_2025,6.173,6.32,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+6623000708,"ОТКРЫТОЕ АКЦИОНЕРНОЕ ОБЩЕСТВО ""ВЫСОКОГОРСКИЙ ГОРНО-ОБОГАТИТЕЛЬНЫЙ КОМБИНАТ""",candidate,,,,2083,31.12.2025,candidate_2025,6.089,7.277,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+6658363011,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""АЮР-ТЕХНОЛОДЖИ""",candidate,,,,2025,31.12.2025,candidate_2025,0.0,0.0,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+6659108134,ЧУЗ КБ РЖД-МЕДИЦИНА Г. ЕКАТЕРИНБУРГ,pilot,U08,,,,,not_in_snapshot,,,2.3,2025,,Свердловская область,https://checko.ru/search?query=6659108134,,unverified,none
+6670412152,ООО БРОНЕВИК ОНЛАЙН,pilot,U06,65,2025,65,31.12.2025,same_2025,0.534,0.301,0.403,2025,,Свердловская область,https://checko.ru/search?query=6670412152,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+6670429220,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""КРИСТАЛЬНЫЙ МИР""",candidate,,,,2422,31.12.2025,candidate_2025,1.394,1.299,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+6671151513,ООО КОМПАНИЯ БРОНЕВИК,pilot,U06,290,2025,290,31.12.2025,same_2025,0.986,0.878,0.965,2025,,Свердловская область,https://checko.ru/search?query=6671151513,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+6674357664,"ЗАКРЫТОЕ АКЦИОНЕРНОЕ ОБЩЕСТВО ""ЭНЕРГОСТРОЙ""",candidate,,,,5092,31.12.2025,candidate_2025,18.263,15.611,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+6679095116,ООО СМАРТ ИТ,pilot,U03,192,2023,,,not_in_snapshot,,,0.326,2023,,Свердловская область,https://checko.ru/search?query=6679095116,,unverified,none
+6803629911,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""ТАМБОВСКИЙ БЕКОН""",candidate,,,,6373,31.12.2025,candidate_2025,57.277,50.473,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+6821000146,"ОТКРЫТОЕ АКЦИОНЕРНОЕ ОБЩЕСТВО ""ТОКАРЕВСКАЯ ПТИЦЕФАБРИКА""",candidate,,,,4614,31.12.2025,candidate_2025,44.944,42.532,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+6827021696,"ООО ""ЗВЕЗДА""",pilot,U01,,,1,31.12.2025,new_2025,0.226,0.23,0.225,2025,68.20.21,Краснодарский край,https://checko.ru/search?query=6827021696,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+6831017477,ООО СИСТЕМЫ СВЯЗИ,pilot,U06,,,,,not_in_snapshot,,,,,,Тамбовская область,https://checko.ru/search?query=6831017477,,unverified,none
+6900000364,"АКЦИОНЕРНОЕ ОБЩЕСТВО ""ГАЗПРОМ ГАЗОРАСПРЕДЕЛЕНИЕ ТВЕРЬ""",candidate,,,,2158,31.12.2025,candidate_2025,4.651,4.047,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+6905050312,ООО ТВЕРЬТЕЛЕКОМ,pilot,U05,,,,,not_in_snapshot,,,,,,Тверская область,https://checko.ru/search?query=6905050312,,unverified,none
+6952010010,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""ТРАНСПОРТНАЯ РЕМОНТНАЯ КОМПАНИЯ""",candidate,,,,2715,31.12.2025,candidate_2025,9.443,8.556,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7017368973,ООО ЗЕЛЕНАЯ ТОЧКА ТОМСК,pilot,U06,,,,,not_in_snapshot,,,,,,Томская область,https://checko.ru/search?query=7017368973,,unverified,none
+7024014862,ООО ТОМСКАЯ СОТОВАЯ СВЯЗЬ,pilot,U06,,,,,not_in_snapshot,,,,,,Томская область,https://checko.ru/search?query=7024014862,,unverified,none
+7102005547,"АКЦИОНЕРНОЕ ОБЩЕСТВО ""ТУЛЬСКОЕ ПРЕДПРИЯТИЕ ТЕПЛОВЫХ СЕТЕЙ""",candidate,,,,2184,31.12.2025,candidate_2025,6.298,6.287,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7103027536,ООО ТОРГОВЫЙ ДОМ МЕТЭКО,pilot,U02,,,0,31.12.2025,new_2025,0.236,0.32,0.236,2025,,Тульская область,https://checko.ru/search?query=7103027536,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7105008031,"АО ""ТУЛАЧЕРМЕТ""",pilot,U20,,,,,not_in_snapshot,,,88.3,2021,24.10.11,Тульская область,https://checko.ru/search?query=7105008031,,unverified,none
+7106031844,ООО УНИВЕРСАЛ ТВ,pilot,U06,,,,,not_in_snapshot,,,,,,Тульская область,https://checko.ru/search?query=7106031844,,unverified,none
+7107097848,ООО УК АЛЬТАИР-ТУЛА,pilot,U06,,,,,not_in_snapshot,,,,,,Тульская область,https://checko.ru/search?query=7107097848,,unverified,none
+7111022115,"АКЦИОНЕРНОЕ ОБЩЕСТВО ""ГЛАНИТ""",candidate,,,,2093,31.12.2025,candidate_2025,20.628,16.966,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7202063567,ООО ТЕЛЕПАТ,pilot,U05,,,1,31.12.2025,new_2025,0.0,0.0,,,,г. Москва,https://checko.ru/search?query=7202063567,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7202083210,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""ЗАПСИБГАЗПРОМ-ГАЗИФИКАЦИЯ""",candidate,,,,2250,31.12.2025,candidate_2025,18.008,17.56,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7203032191,"АКЦИОНЕРНОЕ ОБЩЕСТВО ""ТЮМЕНСКАЯ ДОМОСТРОИТЕЛЬНАЯ КОМПАНИЯ""",candidate,,,,2193,31.12.2025,candidate_2025,16.021,10.315,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7325136173,ООО ОБЛАЧНЫЙ РИТЕИЛ ПЛЮС,pilot,U06,,,,,not_in_snapshot,,,,,,Ульяновская область,https://checko.ru/search?query=7325136173,,unverified,none
+7411005872,"АКЦИОНЕРНОЕ ОБЩЕСТВО ""КОПЕЙСКИЙ МАШИНОСТРОИТЕЛЬНЫЙ ЗАВОД""",candidate,,,,2796,31.12.2025,candidate_2025,11.524,8.142,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7424030241,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""АГРОФИРМА АРИАНТ""",candidate,,,,3676,31.12.2025,candidate_2025,18.601,17.225,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7451207988,ЧУЗ КБ РЖД-МЕДИЦИНА Г. ЧЕЛЯБИНСК,pilot,U08,,,,,not_in_snapshot,,,4.7,2025,,Челябинская область,https://checko.ru/search?query=7451207988,,unverified,none
+7451241509,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""ЛАБИРИНТ""",candidate,,,,2403,31.12.2025,candidate_2025,25.325,23.948,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7451254191,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ СТРОИТЕЛЬНАЯ КОМПАНИЯ ""ИНТЕРПОЛ""",candidate,,,,2024,31.12.2025,candidate_2025,21.222,20.815,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7451302600,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""АВТОТРАНС""",candidate,,,,8406,31.12.2025,candidate_2025,41.247,40.155,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7453142976,ООО МОЛЛ,pilot,U03,,,,,not_in_snapshot,,,20.9,2024,,Челябинская область,https://checko.ru/search?query=7453142976,,unverified,none
+7453231200,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ СТРОИТЕЛЬНАЯ КОМПАНИЯ ""ФОРВАРД""",candidate,,,,3183,31.12.2025,candidate_2025,16.643,16.53,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7453261282,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""КИЛОБАЙТ""",candidate,,,,10451,31.12.2025,candidate_2025,30.408,26.467,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7534018494,ЧУЗ КБ РЖД-МЕДИЦИНА Г.ЧИТА,pilot,U08,,,,,not_in_snapshot,,,3.3,2025,,Забайкальский край,https://checko.ru/search?query=7534018494,,unverified,none
+7536183415,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""ИСТ КОНТЕХ""",candidate,,,,4894,31.12.2025,candidate_2025,35.084,41.973,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7604068188,ЧУЗ КБ РЖД-МЕДИЦИНА Г. ЯРОСЛАВЛЬ,pilot,U08,,,,,not_in_snapshot,,,1.7,2025,,Ярославская область,https://checko.ru/search?query=7604068188,,unverified,none
+7604162536,ООО СЕВЕРСТАЛЬ-ЦЕНТР ЕДИНОГО СЕРВИСА,pilot,U04,1270,2021,,,not_in_snapshot,,,2.3,2021,,Ярославская область,https://checko.ru/search?query=7604162536,,unverified,none
+7605016030,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ  ""КОМПАНИЯ ""ТЕНЗОР""",candidate,,,,6112,31.12.2025,candidate_2025,22.966,18.588,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7606126519,ООО НОВЫЙ СЕРВИС,pilot,U04,,,,,not_in_snapshot,,,,,,Ярославская область,https://checko.ru/search?query=7606126519,,unverified,none
+7610049497,"АКЦИОНЕРНОЕ ОБЩЕСТВО ""ЯРОСЛАВСКИЙ БРОЙЛЕР""",candidate,,,,2154,31.12.2025,candidate_2025,13.698,12.079,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7701757507,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""РЖД-ТРАНСПОРТНАЯ БЕЗОПАСНОСТЬ""",candidate,,,,8321,31.12.2025,candidate_2025,31.817,31.612,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7701859844,ООО ОП РЖД-ОХРАНА,pilot,U08,3212,2025,3212,31.12.2025,same_2025,3.573,3.146,3.0,2025,,г. Москва,https://checko.ru/search?query=7701859844,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7701867771,"АКЦИОНЕРНОЕ ОБЩЕСТВО ""МОСВОДОКАНАЛСТРОЙТРЕСТ""",candidate,,,,3120,31.12.2025,candidate_2025,21.98,22.664,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7702019950,"АКЦИОНЕРНОЕ ОБЩЕСТВО ""КЭПТ""",candidate,,,,2083,31.12.2025,candidate_2025,8.558,8.46,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7702322731,"АКЦИОНЕРНОЕ ОБЩЕСТВО ""БАМТОННЕЛЬСТРОЙ-МОСТ""",candidate,,,,2556,31.12.2025,candidate_2025,49.178,51.696,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7702395874,ООО ЭРИОН,pilot,U06,93,2025,93,31.12.2025,same_2025,9.742,2.942,3.9,2025,,г. Москва,https://checko.ru/search?query=7702395874,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7702527457,ООО КОММИТ КЭПИТАЛ,pilot,U05,,,0,31.12.2025,new_2025,1.123,1.289,1.1,2025,,г. Москва,https://checko.ru/search?query=7702527457,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7702527584,ООО МИРАНДА-МЕДИА,pilot,U05,1447,2025,1447,31.12.2025,same_2025,9.04,14.257,8.4,2025,,Республика Крым,https://checko.ru/search?query=7702527584,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7703007980,"АКЦИОНЕРНОЕ ОБЩЕСТВО ""СЖС ВОСТОК ЛИМИТЕД""",candidate,,,,2522,31.12.2025,candidate_2025,13.692,11.362,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7703071777,ООО ГПМ РТВ,pilot,U10,402,2021,,,not_in_snapshot,,,15.0,2021,,г. Москва,https://checko.ru/search?query=7703071777,,unverified,none
+7703255661,ООО ПИК-КОРПОРАЦИЯ,pilot,U07,,,,,not_in_snapshot,,,,,,г. Москва,https://checko.ru/search?query=7703255661,,unverified,none
+7703270067,"ООО ""АШАН""",pilot,U14,,,,,not_in_snapshot,,,226.0,2023,47.19,Московская область,https://checko.ru/search?query=7703270067,,unverified,none
+7703300240,ООО ПИК СИСТЕМС,pilot,U07,,,,,not_in_snapshot,,,,,,г. Москва,https://checko.ru/search?query=7703300240,,unverified,none
+7703372319,ООО ТОРГОВЫЙ ДОМ ОСНОВА,pilot,U07,,,,,not_in_snapshot,,,,,,г. Москва,https://checko.ru/search?query=7703372319,,unverified,none
+7703421301,ООО ПИК-ИНВЕСТПРОЕКТ,pilot,U07,,,,,not_in_snapshot,,,139.0,2024,,г. Москва,https://checko.ru/search?query=7703421301,,unverified,none
+7703458686,ООО ЛИГАСТРОЙ,pilot,U07,38,2025,38,31.12.2025,same_2025,0.329,0.341,0.327,2025,,г. Москва,https://checko.ru/search?query=7703458686,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7703475515,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""ЛМ КОНСТРАКШН""",candidate,,,,2259,31.12.2025,candidate_2025,25.621,24.78,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7703557503,ООО АРТМЕДИА ГРУПП,pilot,U05,,,,,not_in_snapshot,,,,,,г. Москва,https://checko.ru/search?query=7703557503,,unverified,none
+7703563024,ООО ПИК-МОСКВА,pilot,U07,,,,,not_in_snapshot,,,,,,г. Москва,https://checko.ru/search?query=7703563024,,unverified,none
+7703603904,ООО ГПМ ФИНАНСЫ,pilot,U10,,,,,not_in_snapshot,,,,,,г. Москва,https://checko.ru/search?query=7703603904,,unverified,none
+7703616170,ООО ЦЕНТР ХРАНЕНИЯ ДАННЫХ,pilot,U05,,,,,not_in_snapshot,,,,,,г. Москва,https://checko.ru/search?query=7703616170,,unverified,none
+7703637519,ООО ГП-РЕНОВАЦИЯ,pilot,U07,50,2025,50,31.12.2025,same_2025,0.584,0.576,0.31,2025,,г. Москва,https://checko.ru/search?query=7703637519,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7703653768,ООО ПИК-РИЭЛТИ,pilot,U07,,,0,31.12.2025,new_2025,0.001,0.003,,,,г. Москва,https://checko.ru/search?query=7703653768,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7703702493,ООО ОПЕРАТОР СВЯЗИ,pilot,U06,,,,,not_in_snapshot,,,,,,г. Москва,https://checko.ru/search?query=7703702493,,unverified,none
+7703702895,ООО КАПИТАЛ,pilot,U06,,,,,not_in_snapshot,,,,,,г. Москва,https://checko.ru/search?query=7703702895,,unverified,none
+7703754533,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ЧАСТНАЯ ОХРАННАЯ ОРГАНИЗАЦИЯ ""СТОЛИЧНАЯ БЕЗОПАСНОСТЬ""",candidate,,,,2605,31.12.2025,candidate_2025,6.876,6.836,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7703770101,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""ХАРТИЯ""",candidate,,,,3439,31.12.2025,candidate_2025,20.7,22.356,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7703800010,"АКЦИОНЕРНОЕ ОБЩЕСТВО ""УПРАВЛЕНИЕ РАЗВИТИЯ СТРОИТЕЛЬНЫХ ТЕХНОЛОГИЙ""",candidate,,,,2900,31.12.2025,candidate_2025,15.433,15.333,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7704217370,"ООО ""ИНТЕРНЕТ РЕШЕНИЯ""",pilot,U13,,,,,not_in_snapshot,,,261.4,2022,47.91,г. Москва,https://checko.ru/search?query=7704217370,,unverified,none
+7704370385,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""РСХБ-ИНТЕХ""",candidate,,,,2203,31.12.2025,candidate_2025,12.806,12.551,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7704444816,ООО ВИТРИНА ТВ,pilot,U10,,,,,not_in_snapshot,,,0.211,2021,,г. Москва,https://checko.ru/search?query=7704444816,,unverified,none
+7704448384,"ООО ""МФ-СИА""",pilot,U01,,,0,31.12.2025,new_2025,0.0,0.026,,,70.10.1,г. Москва,https://checko.ru/search?query=7704448384,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7704450802,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""ТРАНСМЕТРОГРУПП""",candidate,,,,3282,31.12.2025,candidate_2025,23.633,23.52,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7704520601,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""ГАЛЕРЕЯ-АЛЕКС""",candidate,,,,2291,31.12.2025,candidate_2025,9.718,9.794,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7704696570,"ООО ""ПРЕФАБ ТЕХНОЛОГИИ""",pilot,U07,3629,2025,3629,31.12.2025,same_2025,23.253,23.7,22.8,2025,43.32.1,г. Москва,https://checko.ru/search?query=7704696570,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7704758192,ООО МОБИТЕЛ,pilot,U05,,,0,31.12.2025,new_2025,2.076,1.239,1.5,2025,,г. Москва,https://checko.ru/search?query=7704758192,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7704876213,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""АРНИ""",candidate,,,,2480,31.12.2025,candidate_2025,5.474,4.261,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7705017253,АО МТТ,pilot,U06,602,2025,602,31.12.2025,same_2025,11.363,10.828,11.2,2025,,г. Москва,https://checko.ru/search?query=7705017253,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7705035012,"ПАО ""МОСЭНЕРГО""",pilot,U17,,,,,not_in_snapshot,,,289.4,2025,35.11.1,г. Москва,https://checko.ru/search?query=7705035012,,unverified,none
+7705466989,"ООО ""ГОРОДСКОЙ СУПЕРМАРКЕТ""",pilot,U01,,,,,not_in_snapshot,,,108.2,2025,47.11,г. Москва,https://checko.ru/search?query=7705466989,,unverified,none
+7705486752,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""ВЕСТЕРН ПЕТРОЛЕУМ ТРАНСПОРТЭЙШН""",candidate,,,,2776,31.12.2025,candidate_2025,32.185,25.149,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7705935687,"ООО ""КУПИШУЗ""",pilot,U11,,,,,not_in_snapshot,,,117.6,2025,46.16,г. Москва,https://checko.ru/search?query=7705935687,,unverified,none
+7705938416,ООО Т.РУ2,pilot,U06,,,,,not_in_snapshot,,,,,,г. Москва,https://checko.ru/search?query=7705938416,,unverified,none
+7706284445,ООО ЭНЕРГОПРОМСБЫТ,pilot,U08,266,2025,266,31.12.2025,same_2025,5.372,5.272,5.2,2025,,г. Москва,https://checko.ru/search?query=7706284445,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7706293136,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""ГРАМОТА""",candidate,,,,2311,31.12.2025,candidate_2025,17.604,17.785,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7706444385,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""УСКОРЕНИЕ БИЗНЕСА""",candidate,,,,2171,31.12.2025,candidate_2025,6.855,6.707,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7706571841,АО АРВИАЙ (РАШЕН ВЕНЧУР ИНВЕСТМЕНТС),pilot,U02,1305,2024,,,not_in_snapshot,,,215.5,2025,,г. Москва,https://checko.ru/search?query=7706571841,,unverified,none
+7706673610,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""БЮДЖЕТНЫЕ И ФИНАНСОВЫЕ ТЕХНОЛОГИИ""",candidate,,,,2268,31.12.2025,candidate_2025,13.581,11.965,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7706783684,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""СЕЗОННАЯ КОЛЛЕКЦИЯ""",candidate,,,,2176,31.12.2025,candidate_2025,11.168,12.435,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7706808603,ООО ЦХД ИНВЕСТ,pilot,U05,,,,,not_in_snapshot,,,,,,г. Москва,https://checko.ru/search?query=7706808603,,unverified,none
+7707049388,"ПАО ""РОСТЕЛЕКОМ""",pilot,U05,,,,,not_in_snapshot,,,350.6,2021,61.10.3,г. Санкт-Петербург,https://checko.ru/search?query=7707049388,,unverified,none
+7707083893,ПАО СБЕРБАНК,pilot,U19,,,,,not_in_snapshot,,,,,64.19,г. Москва,https://checko.ru/search?query=7707083893,,unverified,none
+7707415098,ООО НОВЫЕ ЦИФРОВЫЕ РЕШЕНИЯ,pilot,U06,,,1,31.12.2025,new_2025,0.053,0.068,,,,г. Москва,https://checko.ru/search?query=7707415098,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7707470275,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""ТЕХНОЛОГИЧЕСКИЕ ИНВЕСТИЦИИ""",candidate,,,,2919,31.12.2025,candidate_2025,10.934,14.644,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7707648286,ООО ЭКСПРЕСС РИТЕЙЛ,pilot,U02,,,1,31.12.2025,new_2025,0.464,0.444,0.414,2025,,г. Москва,https://checko.ru/search?query=7707648286,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7707649265,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""ОМС-ЦЕНТР""",candidate,,,,4439,31.12.2025,candidate_2025,8.353,8.276,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7707702649,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""РТК""",candidate,,,,3480,31.12.2025,candidate_2025,18.385,18.051,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7707717363,ООО АЭРОФЛОТ-ФИНАНС,pilot,U09,,,0,31.12.2025,new_2025,0.247,0.057,0.222,2025,,г. Москва,https://checko.ru/search?query=7707717363,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7707717910,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""ЛУКОЙЛ-ИНЖИНИРИНГ""",candidate,,,,3385,31.12.2025,candidate_2025,25.595,24.174,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7707732996,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""ГЛОБАЛТРЕЙД-ЛОГИСТИКС""",candidate,,,,2877,31.12.2025,candidate_2025,7.56,7.468,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7707735436,ООО ТОВАРНЫЕ ЗНАКИ,pilot,U06,,,,,not_in_snapshot,,,,,,г. Москва,https://checko.ru/search?query=7707735436,,unverified,none
+7707767501,ООО МТС ВЕБ СЕРВИСЫ,pilot,U06,5670,2022,,,not_in_snapshot,,,50.1,2025,,г. Москва,https://checko.ru/search?query=7707767501,,unverified,none
+7707834170,ООО ТЕЛЕКОМ ПОВОЛЖЬЕ,pilot,U06,,,,,not_in_snapshot,,,,,,г. Москва,https://checko.ru/search?query=7707834170,,unverified,none
+7708316597,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""РЖД-ТЕХСЕРВИС""",candidate,,,,2177,31.12.2025,candidate_2025,5.984,5.833,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7708331203,ООО РЖД-ТЕХНОЛОГИИ,pilot,U08,133,2025,133,31.12.2025,same_2025,3.235,2.869,2.9,2025,,г. Москва,https://checko.ru/search?query=7708331203,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7708369447,ООО МТС ВЕНЧУРНЫЕ ИНВЕСТИЦИИ,pilot,U06,,,0,31.12.2025,new_2025,0.117,0.414,0.117,2025,,г. Москва,https://checko.ru/search?query=7708369447,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7708503727,"ОАО ""РЖД""",pilot,U08,,,,,not_in_snapshot,,,2000.0,2021,49.20.9,г. Москва,https://checko.ru/search?query=7708503727,,unverified,none
+7708587205,"АО ""РЖДСТРОЙ""",pilot,U08,,,,,not_in_snapshot,,,117.8,2025,42.12,г. Москва,https://checko.ru/search?query=7708587205,,unverified,none
+7708750902,ООО ЭНВИЖН,pilot,U06,,,,,not_in_snapshot,,,,,,г. Москва,https://checko.ru/search?query=7708750902,,unverified,none
+7709317956,ООО СВИТ-КОМ,pilot,U06,,,,,not_in_snapshot,,,,,,г. Москва,https://checko.ru/search?query=7709317956,,unverified,none
+7709324907,ООО УКСИСТЕМА КАПИТАЛ,pilot,U06,,,,,not_in_snapshot,,,,,,г. Москва,https://checko.ru/search?query=7709324907,,unverified,none
+7709410916,ООО МТС-КАПИТАЛ,pilot,U06,,,2,31.12.2025,new_2025,8.849,7.129,7.0,2025,,г. Москва,https://checko.ru/search?query=7709410916,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7709426070,ООО МОБИЛЬНЫЕ ТЕЛЕСИСТЕМЫ,pilot,U06,,,,,not_in_snapshot,,,,,,г. Москва,https://checko.ru/search?query=7709426070,,unverified,none
+7709437570,ООО МТС-РТК,pilot,U06,,,,,not_in_snapshot,,,,,,г. Москва,https://checko.ru/search?query=7709437570,,unverified,none
+7709484636,ООО НУМ,pilot,U06,,,8,31.12.2025,new_2025,0.11,3.116,0.013,2025,,г. Москва,https://checko.ru/search?query=7709484636,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7709490911,ООО СПЕЦИАЛИЗИРОВАННЫЙ ЗАСТРОЙЩИК ТИРОН,pilot,U07,,,1,31.12.2025,new_2025,10.938,9.109,9.0,2025,,г. Москва,https://checko.ru/search?query=7709490911,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7709491048,ООО АРМА,pilot,U07,,,,,not_in_snapshot,,,,,,г. Москва,https://checko.ru/search?query=7709491048,,unverified,none
+7709628366,ООО БАСТИОН,pilot,U06,,,0,31.12.2025,new_2025,31.897,13.806,0.022,2025,,г. Москва,https://checko.ru/search?query=7709628366,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7709713526,ООО ФОТОН АБЗ,pilot,U07,,,,,not_in_snapshot,,,,,,г. Москва,https://checko.ru/search?query=7709713526,,unverified,none
+7709713533,ООО ФОТОН ЖБИ,pilot,U07,,,,,not_in_snapshot,,,,,,г. Москва,https://checko.ru/search?query=7709713533,,unverified,none
+7709718891,ООО ТС-РИТЕЙЛ,pilot,U06,,,,,not_in_snapshot,,,,,,г. Москва,https://checko.ru/search?query=7709718891,,unverified,none
+7709769582,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""ГАЗПРОМ НЕДРА""",candidate,,,,3965,31.12.2025,candidate_2025,57.13,260.336,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7709840210,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""ЛУКОЙЛ-МНОГОФУНКЦИОНАЛЬНЫЙ ЦЕНТР ПОДДЕРЖКИ БИЗНЕСА""",candidate,,,,3855,31.12.2025,candidate_2025,18.044,15.572,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7709871530,ООО ТАРОНДИ ЭСТЕЙТ,pilot,U03,,,,,not_in_snapshot,,,,,,г. Санкт-Петербург,https://checko.ru/search?query=7709871530,,unverified,none
+7709909783,ООО СПУТНИКОВОЕ ТВ,pilot,U06,,,,,not_in_snapshot,,,,,,г. Москва,https://checko.ru/search?query=7709909783,,unverified,none
+7710022410,"АКЦИОНЕРНОЕ ОБЩЕСТВО ""ИНСТИТУТ ПО ПРОЕКТИРОВАНИЮ МАГИСТРАЛЬНЫХ ТРУБОПРОВОДОВ""",candidate,,,,3194,31.12.2025,candidate_2025,17.264,17.071,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7710529680,ООО ИКС 5 ГИПЕР,pilot,U02,,,,,not_in_snapshot,,,,,,г. Москва,https://checko.ru/search?query=7710529680,,unverified,none
+7710973102,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""ИНТЕГРИРОВАННЫЕ СИСТЕМЫ УПРАВЛЕНИЯ""",candidate,,,,2006,31.12.2025,candidate_2025,2.86,2.712,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7712014856,АО ШЕРОТЕЛЬ,pilot,U09,174,2025,174,31.12.2025,same_2025,2.128,1.198,1.1,2025,,Московская область,https://checko.ru/search?query=7712014856,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7712040126,"ПАО ""АЭРОФЛОТ""",pilot,U09,,,,,not_in_snapshot,,,760.4,2025,51.10.1,г. Москва,https://checko.ru/search?query=7712040126,,unverified,none
+7712050519,ЧПОУ АКАДЕМИЯ АЭРОФЛОТА,pilot,U09,,,,,not_in_snapshot,,,0.88,2025,,г. Москва,https://checko.ru/search?query=7712050519,,unverified,none
+7712101996,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""КРОСТ-Д""",candidate,,,,7557,31.12.2025,candidate_2025,29.987,29.41,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7713011336,"ПАО ""ПИК СЗ""",pilot,U07,,,,,not_in_snapshot,,,60.4,2024,64.99.3,г. Москва,https://checko.ru/search?query=7713011336,,unverified,none
+7713164519,ООО ПИК ДИЗАЙН,pilot,U07,,,,,not_in_snapshot,,,,,,г. Москва,https://checko.ru/search?query=7713164519,,unverified,none
+7713172975,ООО СМУ-9,pilot,U07,,,,,not_in_snapshot,,,,,,г. Москва,https://checko.ru/search?query=7713172975,,unverified,none
+7713266528,"ООО ""БЕСТТОРГ""",pilot,U01,142,2025,142,31.12.2025,same_2025,0.157,0.355,0.151,2025,78.10.9,г. Москва,https://checko.ru/search?query=7713266528,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7713449176,ООО СЕВЕРСТАЛЬ-СКИФ,pilot,U04,,,,,not_in_snapshot,,,0.194,2021,,г. Москва,https://checko.ru/search?query=7713449176,,unverified,none
+7713449200,ООО ЛЕНТА ТЕХ,pilot,U03,54,2021,,,not_in_snapshot,,,0.224,2021,,Московская область,https://checko.ru/search?query=7713449200,,unverified,none
+7713479734,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""ВЫМПЕЛКОМ-ИНФОРМАЦИОННЫЕ ТЕХНОЛОГИИ""",candidate,,,,3100,31.12.2025,candidate_2025,16.559,15.006,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7713488827,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""СПОРТМАСТЕР ЛАБ""",candidate,,,,2242,31.12.2025,candidate_2025,11.953,11.742,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7713728490,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""ФИЛОСОФИЯ.ИТ""",candidate,,,,2132,31.12.2025,candidate_2025,11.787,11.313,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7713755409,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ГРУППА КОМПАНИЙ ""АЛЬЯНССПЕЦСТРОЙ""",candidate,,,,4130,31.12.2025,candidate_2025,19.065,14.989,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7714122960,"АКЦИОНЕРНОЕ ОБЩЕСТВО ""ШЕРЕМЕТЬЕВО БЕЗОПАСНОСТЬ""",candidate,,,,2958,31.12.2025,candidate_2025,7.214,7.001,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7714211088,ООО АГРО-АВТО,pilot,U02,9509,2021,,,not_in_snapshot,,,111.7,2025,,Московская область,https://checko.ru/search?query=7714211088,,unverified,none
+7714348413,ООО БУМ СП,pilot,U05,,,,,not_in_snapshot,,,,,,г. Москва,https://checko.ru/search?query=7714348413,,unverified,none
+7714348420,ООО БОЛЬШОЙ УНИВЕРСАЛЬНЫЙ МАГАЗИН,pilot,U05,,,,,not_in_snapshot,,,,,,г. Москва,https://checko.ru/search?query=7714348420,,unverified,none
+7714451097,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""МЕГА""",candidate,,,,2557,31.12.2025,candidate_2025,25.232,14.384,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7714572528,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""АДВИРОС""",candidate,,,,4171,31.12.2025,candidate_2025,9.159,9.104,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7714818637,ООО ЭНТЕР,pilot,U05,,,,,not_in_snapshot,,,,,,г. Москва,https://checko.ru/search?query=7714818637,,unverified,none
+7714949365,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""КОНТРАКТСЕРВИС""",candidate,,,,2111,31.12.2025,candidate_2025,7.137,7.022,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7715215381,"АКЦИОНЕРНОЕ ОБЩЕСТВО ""ЛОТЕРЕИ МОСКВЫ""",candidate,,,,5080,31.12.2025,candidate_2025,5.842,7.65,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7715277300,"ООО ""АГРОАСПЕКТ""",pilot,U02,,,,,not_in_snapshot,,,342.8,2025,46.39,г. Москва,https://checko.ru/search?query=7715277300,,unverified,none
+7715290822,"ЗАКРЫТОЕ АКЦИОНЕРНОЕ ОБЩЕСТВО ""БРИДЖТАУН ФУДС""",candidate,,,,3410,31.12.2025,candidate_2025,21.388,21.801,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7715671578,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""ТАКСОМОТОРНЫЙ ПАРК № 20""",candidate,,,,2317,31.12.2025,candidate_2025,8.524,8.167,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7715902899,"ООО ""МАГНИТЭНЕРГО""",pilot,U01,122,2025,122,31.12.2025,same_2025,28.864,28.092,28.8,2025,35.14,Краснодарский край,https://checko.ru/search?query=7715902899,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7716117203,ООО 1520 СИГНАЛ,pilot,U08,385,2025,385,31.12.2025,same_2025,8.827,8.588,8.6,2025,,г. Москва,https://checko.ru/search?query=7716117203,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7716511464,ЧУЗ ЦКБ РЖД-МЕДИЦИНА,pilot,U08,,,,,not_in_snapshot,,,7.6,2025,,г. Москва,https://checko.ru/search?query=7716511464,,unverified,none
+7716646447,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""НАУЧНО-ПРОИЗВОДСТВЕННАЯ КОМПАНИЯ ХИМСТРОЙЭНЕРГО""",candidate,,,,2747,31.12.2025,candidate_2025,65.469,57.951,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7716918034,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""СВ РИТЕЙЛ""",candidate,,,,2797,31.12.2025,candidate_2025,13.558,13.012,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7717625418,ООО А ГРУПП,pilot,U04,,,,,not_in_snapshot,,,74.8,2023,,г. Москва,https://checko.ru/search?query=7717625418,,unverified,none
+7717760738,ООО ВЕБИНАР,pilot,U06,42,2025,42,31.12.2025,same_2025,0.843,0.719,0.798,2025,,г. Москва,https://checko.ru/search?query=7717760738,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7717798160,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""РБЕ""",candidate,,,,29698,31.12.2025,candidate_2025,173.435,162.887,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7718793574,ООО РОКИТ БРЕНДЗ,pilot,U02,,,1,31.12.2025,new_2025,1.166,1.665,1.1,2025,,г. Москва,https://checko.ru/search?query=7718793574,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7718957575,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""ДАЛЬНЕГОРСКИЙ ГОК""",candidate,,,,2049,31.12.2025,candidate_2025,6.636,6.967,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7719524045,ООО ТОРГОВЫЙ ДОМ ПРОДМИКС-П,pilot,U02,,,1,31.12.2025,new_2025,0.429,0.343,0.354,2025,,г. Москва,https://checko.ru/search?query=7719524045,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7719768926,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""АРТ РЕСТ""",candidate,,,,2564,31.12.2025,candidate_2025,10.87,10.346,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7720432945,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""ЭКОЛАЙФ""",candidate,,,,3188,31.12.2025,candidate_2025,14.08,14.03,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7720433441,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""ПОНДЕРА-ИНДУСТРИ""",candidate,,,,2567,31.12.2025,candidate_2025,12.35,11.905,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7720940917,ООО РБФ РИТЕЙЛ,pilot,U03,,,,,not_in_snapshot,,,,,,г. Москва,https://checko.ru/search?query=7720940917,,unverified,none
+7721511903,ООО ЛЕНТА-ЦЕНТР,pilot,U03,,,,,not_in_snapshot,,,,,,г. Москва,https://checko.ru/search?query=7721511903,,unverified,none
+7721511910,ООО ЛЕНТА РИЭЛТИ,pilot,U03,,,,,not_in_snapshot,,,,,,г. Москва,https://checko.ru/search?query=7721511910,,unverified,none
+7721546864,"ООО ""ВАЙЛДБЕРРИЗ""",pilot,U12,,,,,not_in_snapshot,,,135.4,2025,47.91,Московская область,https://checko.ru/search?query=7721546864,,unverified,none
+7721618974,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""АВТО-ПЭК""",candidate,,,,2305,31.12.2025,candidate_2025,8.013,8.086,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7722267655,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""АЙЭФСИЭМ ГРУПП""",candidate,,,,6997,31.12.2025,candidate_2025,25.599,23.699,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7722461620,ООО 5 ПОСТ,pilot,U02,1020,2025,1020,31.12.2025,same_2025,9.805,9.078,7.8,2025,,г. Москва,https://checko.ru/search?query=7722461620,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7723421691,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""ЛЕВ СТРОЙ""",candidate,,,,5254,31.12.2025,candidate_2025,19.114,18.955,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7723518340,ЧУЗ КБ РЖД-МЕДИЦИНА ИМ.Н.А.СЕМАШКО,pilot,U08,,,,,not_in_snapshot,,,6.9,2025,,г. Москва,https://checko.ru/search?query=7723518340,,unverified,none
+7724490000,"АО ""ПОЧТА РОССИИ""",pilot,U18,,,,,not_in_snapshot,,,217.0,2021,53.10.9,г. Москва,https://checko.ru/search?query=7724490000,,unverified,none
+7725693725,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""ОУПЕН МСК""",candidate,,,,5854,31.12.2025,candidate_2025,10.72,10.364,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7726341892,ООО НАЦИОНАЛЬНЫЙ СПОРТИВНЫЙ ТЕЛЕКАНАЛ,pilot,U10,,,,,not_in_snapshot,,,19.8,2021,,г. Москва,https://checko.ru/search?query=7726341892,,unverified,none
+7726394478,ООО НТВ-ПЛЮС,pilot,U10,238,2021,,,not_in_snapshot,,,3.7,2021,,г. Санкт-Петербург,https://checko.ru/search?query=7726394478,,unverified,none
+7726396500,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""ЭКСЦЕЛЬСИОР ЛТД""",candidate,,,,2787,31.12.2025,candidate_2025,3.982,3.63,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7726566720,ООО ИМПУЛЬС-КОНСАЛТ,pilot,U04,,,,,not_in_snapshot,,,,,,г. Москва,https://checko.ru/search?query=7726566720,,unverified,none
+7727228265,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ЧАСТНОЕ ОХРАННОЕ ПРЕДПРИЯТИЕ ""СТАРК-АГЕНТСТВО БЕЗОПАСНОСТИ""",candidate,,,,2956,31.12.2025,candidate_2025,3.864,3.839,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7727245824,ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ТАМИ И КО,candidate,,,,2149,31.12.2025,candidate_2025,24.645,21.597,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7727542383,ООО САЛОН СВЯЗИ ЭЛЬДОРАДО,pilot,U06,,,,,not_in_snapshot,,,,,,г. Москва,https://checko.ru/search?query=7727542383,,unverified,none
+7727597978,"НЕПУБЛИЧНОЕ АКЦИОНЕРНОЕ ОБЩЕСТВО ""ПРЕМЬЕРСТРОЙДИЗАЙН",candidate,,,,2816,31.12.2025,candidate_2025,11.166,10.881,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7727687727,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ЧАСТНАЯ ОХРАННАЯ ОРГАНИЗАЦИЯ ""СПЕЦ-ГРУПП""",candidate,,,,3342,31.12.2025,candidate_2025,4.546,4.474,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7727731461,ООО ВОТРОН,pilot,U05,,,0,31.12.2025,new_2025,0.0,0.009,,,,г. Москва,https://checko.ru/search?query=7727731461,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7727790940,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""СЕРВИОНИКА""",candidate,,,,3847,31.12.2025,candidate_2025,22.94,23.92,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7728029110,АО ТОРГОВЫЙ ДОМ ПЕРЕКРЕСТОК,pilot,U02,,,,,not_in_snapshot,,,1000.0,2025,,г. Москва,https://checko.ru/search?query=7728029110,,unverified,none
+7728517686,ООО ПИК-СТРОИТЕЛЬНЫЕ ТЕХНОЛОГИИ,pilot,U07,,,0,31.12.2025,new_2025,0.086,0.158,,,,г. Москва,https://checko.ru/search?query=7728517686,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7728564189,ООО УПРАВЛЯЮЩАЯ КОМПАНИЯ АУРА,pilot,U10,25,2021,,,not_in_snapshot,,,1.7,2021,,г. Санкт-Петербург,https://checko.ru/search?query=7728564189,,unverified,none
+7728582212,ООО ГПМ МАТЧ,pilot,U10,,,,,not_in_snapshot,,,,,,г. Москва,https://checko.ru/search?query=7728582212,,unverified,none
+7728615524,ООО ЭЛЬДОРАДО-ЦЕНТР,pilot,U06,,,,,not_in_snapshot,,,,,,г. Москва,https://checko.ru/search?query=7728615524,,unverified,none
+7728632689,"ООО ""КОРПОРАТИВНЫЙ ЦЕНТР ИКС 5""",pilot,U02,,,,,not_in_snapshot,,,,,47.11,г. Москва,https://checko.ru/search?query=7728632689,,unverified,none
+7728665444,ООО ГПМ РЕКЛАМА,pilot,U10,218,2021,,,not_in_snapshot,,,13.2,2021,,г. Москва,https://checko.ru/search?query=7728665444,,unverified,none
+7728668727,"АО ""ГАЗПРОМ-МЕДИА ХОЛДИНГ""",pilot,U10,164,2021,,,not_in_snapshot,,,0.383,2021,70.22,г. Санкт-Петербург,https://checko.ru/search?query=7728668727,,unverified,none
+7728895102,ООО ИНТЕЛСИТИГРУПП,pilot,U06,,,,,not_in_snapshot,,,,,,Ставропольский край,https://checko.ru/search?query=7728895102,,unverified,none
+7729485719,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""АЭРОФЛОТ ТЕХНИКС""",candidate,,,,3152,31.12.2025,candidate_2025,14.534,15.109,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7729790409,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""СОВРЕМЕННЫЕ СИСТЕМЫ РЕНОВАЦИИ""",candidate,,,,2268,31.12.2025,candidate_2025,28.58,25.482,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7730152672,ООО ИНТЕКС ТРЭЙД,pilot,U07,,,,,not_in_snapshot,,,,,,г. Москва,https://checko.ru/search?query=7730152672,,unverified,none
+7730153186,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ФСК  ""МОСТООТРЯД-47""",candidate,,,,2990,31.12.2025,candidate_2025,19.373,18.729,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7730320415,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""РСК""",candidate,,,,3431,31.12.2025,candidate_2025,24.492,24.15,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7730517394,ООО АУРА-МЕДИА,pilot,U10,,,,,not_in_snapshot,,,,,,г. Москва,https://checko.ru/search?query=7730517394,,unverified,none
+7731320369,ООО НАЦИОНАЛЬНЫЙ РЕКЛАМНЫЙ АЛЬЯНС,pilot,U10,351,2023,,,not_in_snapshot,,,21.9,2023,,г. Москва,https://checko.ru/search?query=7731320369,,unverified,none
+7731331850,ООО НОВАЯ СЕРВИСНАЯ КОМПАНИЯ,pilot,U10,,,,,not_in_snapshot,,,22.0,2025,,Краснодарский край,https://checko.ru/search?query=7731331850,,unverified,none
+7731622715,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""СТРОЙМАГИСТРАЛЬ""",candidate,,,,2263,31.12.2025,candidate_2025,20.378,19.394,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7733247900,ООО МТС АВТО,pilot,U06,,,7,31.12.2025,new_2025,0.972,2.043,0.923,2025,,г. Москва,https://checko.ru/search?query=7733247900,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7733472864,"ООО ""СМЫСЛОВАЯ 226""",pilot,U01,,,2,31.12.2025,new_2025,0.0,0.053,,,90.04.2,г. Москва,https://checko.ru/search?query=7733472864,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7734257891,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""ИНФРАСТРУКТУРА ТК""",candidate,,,,2425,31.12.2025,candidate_2025,22.596,19.646,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7734443270,"АО ""ВКУСВИЛЛ""",pilot,U15,,,,,not_in_snapshot,,,358.6,2025,47.11,Московская область,https://checko.ru/search?query=7734443270,,unverified,none
+7736189037,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ЧАСТНОЕ ОХРАННОЕ ПРЕДПРИЯТИЕ ""ГАЗПРОМ ОХРАНА""",candidate,,,,2137,31.12.2025,candidate_2025,3.4,3.341,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7736313541,"ООО ""СЕЛЕКТИ""",pilot,U22,65,2025,65,31.12.2025,same_2025,0.365,0.456,0.356,2025,78.1,г. Москва,https://checko.ru/search?query=7736313541,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7736536770,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""ТРАНСНЕФТЬ ФИНАНС""",candidate,,,,2479,31.12.2025,candidate_2025,12.693,11.155,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7740000076,"ПАО ""МТС""",pilot,U06,,,,,not_in_snapshot,,,476.8,2025,61.20.2,г. Москва,https://checko.ru/search?query=7740000076,,unverified,none
+7743180892,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""ТЦР""",candidate,,,,8108,31.12.2025,candidate_2025,50.455,47.709,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7743370854,"ООО ""ГАСТРОНОМ МЕДИА""",pilot,U01,193,2025,193,31.12.2025,same_2025,0.971,0.795,0.971,2025,73.11.1,г. Москва,https://checko.ru/search?query=7743370854,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7743384198,"АКЦИОНЕРНОЕ ОБЩЕСТВО ""МОСКОВСКОЕ ПРОТЕЗНО-ОРТОПЕДИЧЕСКОЕ ПРЕДПРИЯТИЕ""",candidate,,,,4092,31.12.2025,candidate_2025,15.527,14.83,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7743397503,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""СТРОЙКОНСТРАКШЕН""",candidate,,,,3381,31.12.2025,candidate_2025,13.744,13.704,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7743627683,ООО ТД ЦНТ,pilot,U06,,,7,31.12.2025,new_2025,0.396,0.344,0.305,2025,,г. Москва,https://checko.ru/search?query=7743627683,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7743895280,ООО Т2 МОБАЙЛ,pilot,U05,,,,,not_in_snapshot,,,273.7,2024,,г. Москва,https://checko.ru/search?query=7743895280,,unverified,none
+7743911800,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""ОЗОН СЕРВИС""",candidate,,,,3161,31.12.2025,candidate_2025,2.937,2.843,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7743912930,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""ГЛАВКАПСТРОЙ""",candidate,,,,5068,31.12.2025,candidate_2025,29.164,24.794,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7751009218,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""НПО ПРОМЕТ""",candidate,,,,2440,31.12.2025,candidate_2025,23.61,21.534,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7751030347,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""СТЕЛЛАР КОНСТРАКШН""",candidate,,,,2994,31.12.2025,candidate_2025,14.957,14.596,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7751374549,ООО ДОМЛЕНТА,pilot,U03,,,,,not_in_snapshot,,,,,,г. Москва,https://checko.ru/search?query=7751374549,,unverified,none
+7801182620,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""БАЛТМОСТСТРОЙ""",candidate,,,,2161,31.12.2025,candidate_2025,10.117,9.516,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7802753682,ООО КФР РИЭЛ ЭСТЕЙТ 1,pilot,U03,,,,,not_in_snapshot,,,,,,г. Санкт-Петербург,https://checko.ru/search?query=7802753682,,unverified,none
+7802753869,ООО КЕСКО ФУД РУС,pilot,U03,,,,,not_in_snapshot,,,,,,г. Санкт-Петербург,https://checko.ru/search?query=7802753869,,unverified,none
+7802771240,ООО БАБУШКИНА-2,pilot,U03,,,,,not_in_snapshot,,,,,,г. Санкт-Петербург,https://checko.ru/search?query=7802771240,,unverified,none
+7804302780,ЧУЗ КБ РЖД-МЕДИЦИНА Г. САНКТ-ПЕТЕРБУРГА,pilot,U08,,,,,not_in_snapshot,,,3.2,2025,,г. Санкт-Петербург,https://checko.ru/search?query=7804302780,,unverified,none
+7806302994,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""ОХРАННАЯ ОРГАНИЗАЦИЯ ""АН-СЕКЬЮРИТИ СЕВЕРО-ЗАПАД""",candidate,,,,2054,31.12.2025,candidate_2025,3.7,3.402,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7810396402,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""ВЕРИТАС ВЬЮ""",candidate,,,,2090,31.12.2025,candidate_2025,11.414,10.445,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7810904590,"АКЦИОНЕРНОЕ ОБЩЕСТВО ""МЕТРОСТРОЙ СЕВЕРНОЙ СТОЛИЦЫ""",candidate,,,,4200,31.12.2025,candidate_2025,36.572,36.056,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7813672361,ООО НОВЫЕ РЕШЕНИЯ И ТЕХНОЛОГИИ,pilot,U04,,,,,not_in_snapshot,,,,,,г. Санкт-Петербург,https://checko.ru/search?query=7813672361,,unverified,none
+7814010096,"АКЦИОНЕРНОЕ ОБЩЕСТВО ""ТРЕТИЙ ПАРК""",candidate,,,,2307,31.12.2025,candidate_2025,12.82,13.463,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7814118903,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""ПРОМСТРОЙМОНТАЖ""",candidate,,,,3690,31.12.2025,candidate_2025,10.131,9.913,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7814148471,"ООО ""ЛЕНТА""",pilot,U03,,,,,not_in_snapshot,,,495.9,2021,47.11,г. Санкт-Петербург,https://checko.ru/search?query=7814148471,,unverified,none
+7816157915,АО ИКС 5 НЕДВИЖИМОСТЬ,pilot,U02,,,,,not_in_snapshot,,,12.2,2025,,г. Санкт-Петербург,https://checko.ru/search?query=7816157915,,unverified,none
+7817323442,ООО СЕВЕРСТАЛЬ СМЦ-КОЛПИНО,pilot,U04,,,,,not_in_snapshot,,,,,,г. Санкт-Петербург,https://checko.ru/search?query=7817323442,,unverified,none
+7820047859,ООО ПРОЕКТНАЯ СРЕДА,pilot,U06,151,2025,151,31.12.2025,same_2025,1.18,1.49,1.2,2025,,г. Санкт-Петербург,https://checko.ru/search?query=7820047859,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7825706086,"ООО ""АГРОТОРГ""",pilot,U02,,,,,not_in_snapshot,,,3400.0,2025,47.11,г. Санкт-Петербург,https://checko.ru/search?query=7825706086,,unverified,none
+7826084060,"ООО ""ТК""ЗЕЛЕНАЯ ЛИНИЯ""",pilot,U01,2009,2025,2009,31.12.2025,same_2025,10.4,9.762,10.1,2025,01.13.1,Краснодарский край,https://checko.ru/search?query=7826084060,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7838013473,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""ВЕСТ-СЕРВИС""",candidate,,,,4196,31.12.2025,candidate_2025,18.556,20.833,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7838017541,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""ПЕТЕРБУРГГАЗ""",candidate,,,,2772,31.12.2025,candidate_2025,13.349,9.595,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7838024362,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""ПЕТЕРБУРГТЕПЛОЭНЕРГО""",candidate,,,,2075,31.12.2025,candidate_2025,15.849,14.696,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7840383697,ООО ПРИМА,pilot,U02,,,1,31.12.2025,new_2025,0.285,0.742,0.255,2025,,г. Санкт-Петербург,https://checko.ru/search?query=7840383697,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7841318330,ООО СПБ-ГИПРОШАХТ,pilot,U04,300,2021,,,not_in_snapshot,,,1.8,2022,,г. Санкт-Петербург,https://checko.ru/search?query=7841318330,,unverified,none
+7841424956,ООО МИДГАРД,pilot,U03,,,,,not_in_snapshot,,,,,,г. Санкт-Петербург,https://checko.ru/search?query=7841424956,,unverified,none
+7841468537,ООО МВС ОБЛАЧНЫЕ РЕШЕНИЯ,pilot,U06,129,2025,129,31.12.2025,same_2025,5.34,4.808,4.4,2025,,г. Москва,https://checko.ru/search?query=7841468537,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+7842006609,ООО КАЙЗЕР,pilot,U02,,,,,not_in_snapshot,,,,,,г. Санкт-Петербург,https://checko.ru/search?query=7842006609,,unverified,none
+8603093264,"АКЦИОНЕРНОЕ ОБЩЕСТВО ""ЕРМАКОВСКОЕ ПРЕДПРИЯТИЕ ПО РЕМОНТУ СКВАЖИН""",candidate,,,,6719,31.12.2025,candidate_2025,23.626,23.279,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+8608055946,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""ЭПУ СЕРВИС""",candidate,,,,3248,31.12.2025,candidate_2025,35.614,29.556,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+8608063129,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""СПЕЦПРОМСЕРВИС""",candidate,,,,5702,31.12.2025,candidate_2025,44.934,62.609,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+8612003852,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""ЭКОТОН""",candidate,,,,5391,31.12.2025,candidate_2025,34.361,30.755,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+8620001545,"АКЦИОНЕРНОЕ ОБЩЕСТВО ""ИНВЕСТИЦИОННАЯ НЕФТЯНАЯ КОМПАНИЯ""",candidate,,,,3798,31.12.2025,candidate_2025,15.807,14.926,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+8903018853,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""НАДЫМСТРОЙГАЗДОБЫЧА""",candidate,,,,2669,31.12.2025,candidate_2025,15.747,17.702,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+8904051130,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""ГАЗПРОМ ПОДЗЕМРЕМОНТ""",candidate,,,,2605,31.12.2025,candidate_2025,16.094,16.666,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+8904073818,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""ГАЗЭНЕРГОСТРОЙ""",candidate,,,,2507,31.12.2025,candidate_2025,21.031,21.016,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+8905039143,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""ПАРТНЕРЫ НОЯБРЬСК""",candidate,,,,3963,31.12.2025,candidate_2025,13.342,13.134,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+9102189792,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""СИТИСТАФФ""",candidate,,,,3716,31.12.2025,candidate_2025,4.161,4.156,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+9102256223,"АКЦИОНЕРНОЕ ОБЩЕСТВО ""КРЫМХЛЕБ""",candidate,,,,2293,31.12.2025,candidate_2025,4.822,4.588,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+9102297251,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""ЧЕРНОМОРТРАНСГАЗ""",candidate,,,,2390,31.12.2025,candidate_2025,21.502,23.291,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+9200003904,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""ПОСЕЙДОН""",candidate,,,,2472,31.12.2025,candidate_2025,26.662,24.126,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+9308011724,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""ТОРГОВЫЙ ДОМ ""ГОРНЯК""",candidate,,,,5785,31.12.2025,candidate_2025,28.719,26.875,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+9311013270,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""МАСТЕР-ТОРГ""",candidate,,,,2299,31.12.2025,candidate_2025,29.464,29.058,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+9402004925,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""ТРАНСПОРТНАЯ КОМПАНИЯ ""ВОЯЖ""",candidate,,,,3046,31.12.2025,candidate_2025,22.56,20.903,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+9701021862,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""ИНСТИТУТ ПО ИЗЫСКАНИЯМ И ПРОЕКТИРОВАНИЮ ТРАНСПОРТНЫХ И ИНЖЕНЕРНЫХ СООРУЖЕНИЙ ""МОСИНЖПРОЕКТ""",candidate,,,,2337,31.12.2025,candidate_2025,11.902,10.889,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+9701088994,ООО РАЗВИТИЕ МАЛЫХ ФОРМАТОВ,pilot,U02,,,1,31.12.2025,new_2025,3.091,2.848,2.9,2025,,г. Москва,https://checko.ru/search?query=9701088994,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+9701163218,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""ПЕРСОНАЛ РЕСУРС""",candidate,,,,4302,31.12.2025,candidate_2025,2.348,2.323,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+9701245365,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""ЛИМЕКС""",candidate,,,,3588,31.12.2025,candidate_2025,25.232,14.384,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+9702024640,"ООО ""ГПМ ПАРТНЕР""",pilot,U10,624,2021,,,not_in_snapshot,,,1.9,2021,63.99.12,г. Санкт-Петербург,https://checko.ru/search?query=9702024640,,unverified,none
+9702034494,ООО СТВ МТС,pilot,U06,52,2025,52,31.12.2025,same_2025,0.469,0.862,0.308,2025,,г. Москва,https://checko.ru/search?query=9702034494,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+9703154829,ООО ПРОМБЛОК,pilot,U07,,,0,31.12.2025,new_2025,4.494,0.289,0.117,2025,,г. Москва,https://checko.ru/search?query=9703154829,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+9703178604,ООО УК ПИК ХОЛДИНГ,pilot,U07,,,0,31.12.2025,new_2025,0.0,0.001,,,,г. Москва,https://checko.ru/search?query=9703178604,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+9704003050,ООО ГАСТРОНОМИЯ,pilot,U02,208,2025,208,31.12.2025,same_2025,8.729,9.294,8.5,2025,,г. Москва,https://checko.ru/search?query=9704003050,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+9704083264,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""МАРКЕТ.ОПЕРАЦИИ""",candidate,,,,2481,31.12.2025,candidate_2025,19.119,18.824,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+9704107589,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""ЯНДЕКС.ДОСТАВКА ХОЛДИНГ""",candidate,,,,2765,31.12.2025,candidate_2025,14.861,14.594,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+9704150369,ООО СТФ КОНСАЛТ,pilot,U02,22,2025,22,31.12.2025,same_2025,1.007,1.105,0.642,2025,,г. Москва,https://checko.ru/search?query=9704150369,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+9704161593,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""ЯНДЕКС КРАУД""",candidate,,,,7427,31.12.2025,candidate_2025,14.925,14.11,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+9704258027,ООО АРТУСИ ТЕХНОЛОГИИ,pilot,U02,,,3,31.12.2025,new_2025,0.013,0.036,,,,г. Москва,https://checko.ru/search?query=9704258027,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+9705001313,ООО АВИАКОМПАНИЯ ПОБЕДА,pilot,U09,,,,,not_in_snapshot,,,92.4,2023,,г. Москва,https://checko.ru/search?query=9705001313,,unverified,none
+9705173190,АНО УМНЫЙ МНОГОКВАРТИРНЫЙ ДОМ,pilot,U06,,,,,not_in_snapshot,,,0.015,2025,,г. Москва,https://checko.ru/search?query=9705173190,,unverified,none
+9709006506,ООО МТС ЭНЕРГО,pilot,U06,,,17,31.12.2025,new_2025,13.78,13.68,13.8,2025,,г. Москва,https://checko.ru/search?query=9709006506,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+9709073534,АО МВС,pilot,U06,,,1,31.12.2025,new_2025,0.032,0.023,,,,г. Москва,https://checko.ru/search?query=9709073534,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+9709081870,ООО МТС ТРЭВЕЛ,pilot,U06,20,2025,20,31.12.2025,same_2025,0.815,4.69,0.122,2025,,г. Москва,https://checko.ru/search?query=9709081870,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+9709092382,ООО МТС УД,pilot,U06,,,2,31.12.2025,new_2025,0.103,0.788,0.06,2025,,г. Москва,https://checko.ru/search?query=9709092382,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+9709105426,ООО МТС АЙКАР,pilot,U06,,,5,31.12.2025,new_2025,0.017,0.048,0.017,2025,,г. Москва,https://checko.ru/search?query=9709105426,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+9710017196,ООО УМНЫЙ КОШЕЛЕК,pilot,U06,,,17,31.12.2025,new_2025,0.035,0.09,0.033,2025,,г. Москва,https://checko.ru/search?query=9710017196,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+9710089440,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""АВИТО ТЕХ""",candidate,,,,4123,31.12.2025,candidate_2025,33.242,34.516,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+9713037835,ООО СОВРЕМЕННЫЕ ИНФОРМАЦИОННЫЕ ТЕХНОЛОГИИ И РЕШЕНИЯ,pilot,U02,,,,,not_in_snapshot,,,,,,г. Москва,https://checko.ru/search?query=9713037835,,unverified,none
+9714069290,АО СОЛАР СЕКЬЮРИТИ,pilot,U05,,,,,not_in_snapshot,,,5.2,2025,,г. Москва,https://checko.ru/search?query=9714069290,,unverified,none
+9715521576,ООО ГОЛЬФСТРИМ ОХРАННЫЕ СИСТЕМЫ,pilot,U06,,,,,not_in_snapshot,,,2.5,2025,,г. Москва,https://checko.ru/search?query=9715521576,,unverified,none
+9718278665,ООО УК ДИРЕКТ СТАР,pilot,U09,,,0,31.12.2025,new_2025,0.0,0.001,,,,г. Москва,https://checko.ru/search?query=9718278665,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+9719048431,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""ДЕЛОВЫЕ ЛИНИИ ЛИЗИНГ""",candidate,,,,2025,31.12.2025,candidate_2025,25.232,14.384,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+9722004963,ООО ОНЛАЙН-ГИПЕРМАРКЕТ,pilot,U02,,,,,not_in_snapshot,,,,,,г. Москва,https://checko.ru/search?query=9722004963,,unverified,none
+9722010808,ООО ИКС 5 ДИДЖИТАЛ,pilot,U02,637,2024,,,not_in_snapshot,,,43.9,2025,,г. Москва,https://checko.ru/search?query=9722010808,,unverified,none
+9722027590,ООО ИКС5-ВОСТОЧНАЯ СИБИРЬ,pilot,U02,,,1,31.12.2025,new_2025,0.003,0.003,,,,г. Москва,https://checko.ru/search?query=9722027590,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+9722033298,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""СВАРОЧНО-МОНТАЖНАЯ КОМПАНИЯ""",candidate,,,,2516,31.12.2025,candidate_2025,9.12,9.11,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+9722075227,ООО КОАЛИЦИОННАЯ ПРОГРАММА ЛОЯЛЬНОСТИ,pilot,U02,91,2025,91,31.12.2025,same_2025,1.866,1.918,1.7,2025,,г. Москва,https://checko.ru/search?query=9722075227,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+9722079341,"ПАО ""КОРПОРАТИВНЫЙ ЦЕНТР ИКС 5""",pilot,U02,,,,,not_in_snapshot,,,85.7,2025,70.1,г. Москва,https://checko.ru/search?query=9722079341,,unverified,none
+9723191120,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""ОЗМ""",candidate,,,,2232,31.12.2025,candidate_2025,7.051,6.902,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+9725046231,ООО ИРТЕЯ,pilot,U06,152,2025,152,31.12.2025,same_2025,2.124,3.616,2.1,2025,,г. Москва,https://checko.ru/search?query=9725046231,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+9725145240,ООО ЦИФРОВОЙ КОНТРОЛЬ,pilot,U06,,,0,31.12.2025,new_2025,0.015,0.05,,,,г. Москва,https://checko.ru/search?query=9725145240,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+9725145754,ООО ЛАБ.И,pilot,U06,,,0,31.12.2025,new_2025,0.0,0.002,,,,г. Москва,https://checko.ru/search?query=9725145754,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+9726018773,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""ГЛОБАЛ КЭПИТАЛ КОНСТРАКШН""",candidate,,,,2715,31.12.2025,candidate_2025,52.476,46.575,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+9726067241,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""А ТОРГ""",candidate,,,,2549,31.12.2025,candidate_2025,46.579,45.309,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+9727071480,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""ВЕРОНА КАПИТАЛ""",candidate,,,,3673,31.12.2025,candidate_2025,24.462,24.02,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+9727077820,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""НОВЫЕ РЕСУРСЫ""",candidate,,,,2245,31.12.2025,candidate_2025,12.258,11.802,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+9727103132,"АКЦИОНЕРНОЕ ОБЩЕСТВО ""ОЗЕРСКИЙ АРМАТУРНЫЙ ЗАВОД""",candidate,,,,4057,31.12.2025,candidate_2025,0.0,0.0,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+9728128820,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""ШЮЗ""",candidate,,,,2857,31.12.2025,candidate_2025,12.114,11.868,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+9729304853,"ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ""ПОЧТА СЕРВИС""",candidate,,,,2510,31.12.2025,candidate_2025,6.026,5.848,,,,,,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+9731033590,ООО ТЕРМОПЛАСТИКОВЫЕ КОМПОЗИТНЫЕ ТЕХНОЛОГИИ,pilot,U04,,,9,31.12.2025,new_2025,0.04,0.036,0.017,2025,,Московская область,https://checko.ru/search?query=9731033590,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none
+9731072222,ООО И. Т. И.,pilot,U04,,,1,31.12.2025,new_2025,0.014,0.014,,,,г. Москва,https://checko.ru/search?query=9731072222,https://drive.google.com/file/d/1ZcS3rpkpsz8IGy7FJlouKhk_EpJ7PlKn/view,unverified,none

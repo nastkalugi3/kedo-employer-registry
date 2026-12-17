@@ -1,0 +1,29 @@
+{
+  "group_rows": 26,
+  "target_groups": 18,
+  "target_status_ge2": 11,
+  "target_status_counts": {
+    "0": 7,
+    "2": 8,
+    "3": 3
+  },
+  "target_revenue_known": 11,
+  "legal_rows": 590,
+  "legal_active": 469,
+  "legal_status_counts": {
+    "ACTIVE": 469,
+    "LIQUIDATED": 105,
+    "BANKRUPT": 6,
+    "UNKNOWN": 5,
+    "REORGANIZING": 5
+  },
+  "active_okved_known": 469,
+  "schr_2025_known": 379,
+  "group_brand_rows": 29,
+  "target_group_brand_rows": 21,
+  "target_distinct_groups_bridge": 18,
+  "evidence_v3": 29,
+  "evidence_new": 17,
+  "actual_employee_penetration": null,
+  "market_size": null
+}
