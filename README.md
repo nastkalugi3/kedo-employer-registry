@@ -107,7 +107,7 @@ python datalens_v39/build_datalens.py . --out dl39    # витрины дашб�
 
 ## Материалы этапа 1
 
-- [Отчёт по этапу 1 (Word)](https://drive.google.com/file/d/1U-3uGhTLkWNTW8TJK74o6w2HS5zuvj5E/view)
+- [Отчёт по этапу 1 (Word)](https://drive.google.com/file/d/13jVzI93RZJj52gajzGayOUs-LvwE8upH/view)
 - [Google-таблица пилотного реестра](https://docs.google.com/spreadsheets/d/1j76joAUl9uM53ZG3seMnnp1WTsCfgjXRVmJJNqeig-Q/edit)
 - [Дашборд Yandex DataLens](https://datalens.yandex/cu1kv4i9oubwu)
 
