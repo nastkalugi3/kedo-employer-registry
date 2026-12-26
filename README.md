@@ -1,5 +1,7 @@
 # Реестр крупных работодателей РФ и проникновение КЭДО
 
+![Large employers and e-HR documents](docs/cover.png)
+
 [![CI](https://github.com/nastkalugi3/kedo-employer-registry/actions/workflows/ci.yml/badge.svg)](https://github.com/nastkalugi3/kedo-employer-registry/actions/workflows/ci.yml)
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nastkalugi3/kedo-employer-registry/blob/main/notebooks/stage1_calculations.ipynb)
 [![Dashboard](https://img.shields.io/badge/dashboard-Yandex%20DataLens-1f5c99)](https://datalens.yandex/cu1kv4i9oubwu)
